@@ -3519,6 +3519,15 @@
 "Antwerp-Tax"
 ]
 },
+"anvone": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"anvone"
+]
+},
 "anymessage": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -8002,6 +8011,15 @@
 "aambeabe"
 ]
 },
+"beasthammer": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"BEASTHAMMER"
+]
+},
 "beateholzleitner": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -8132,6 +8150,15 @@
 "CAST",
 "Callibri",
 "SystemTera"
+]
+},
+"beketospkazograniczonodpowiedzialnoci": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BeKeto"
 ]
 },
 "bekogrundigsterreich": {
@@ -8505,6 +8532,15 @@
 ],
 "sender_ids": [
 "Berliner VB"
+]
+},
+"berlingatelier": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"BERLING"
 ]
 },
 "bernardomode": {
@@ -9315,6 +9351,15 @@
 ],
 "sender_ids": [
 "Biostile"
+]
+},
+"biotechenergietechnik": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Biotech"
 ]
 },
 "biotronik": {
@@ -11243,6 +11288,15 @@
 "MIKROZENSUS"
 ]
 },
+"bundesdruckerei": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"IDIssuerDE"
+]
+},
 "bundesministeriumfrarbeitsozialesgesundheitpflegekonsumentenschutz": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11745,6 +11799,15 @@
 ],
 "sender_ids": [
 "CAF MCL"
+]
+},
+"cafpromenade": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"PromenadeG"
 ]
 },
 "caintholding": {
@@ -17893,6 +17956,15 @@
 "DrDolezal"
 ]
 },
+"drangelikakurz": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"KurzMed-at"
+]
+},
 "dranitamang": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -19546,6 +19618,15 @@
 "Wisebooking"
 ]
 },
+"dubniczszerviz": {
+"first_seen": "2026-12-01",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DUBNICZ"
+]
+},
 "ducatimotorholding": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -19755,6 +19836,17 @@
 "Kvickr"
 ]
 },
+"easyjetairlinecompany": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"HCLIMP",
+"easyJetDev",
+"ezyIT-Alert"
+]
+},
 "easylifeperchtold": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -19774,6 +19866,15 @@
 "EasyPark",
 "Easypark",
 "FlowBird"
+]
+},
+"easyplusmedia": {
+"first_seen": "2026-12-01",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"EasyPlus"
 ]
 },
 "easysim": {
@@ -21852,6 +21953,15 @@
 ],
 "sender_ids": [
 "BOLLSEN"
+]
+},
+"erzeugergemeinschaftdonautalverein": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"EZGDonautal"
 ]
 },
 "erzeugergemeinschaftsdbayern": {
@@ -26596,6 +26706,15 @@
 "GasthofBaer"
 ]
 },
+"gasthofkroneumhauseneu": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Krone6441"
+]
+},
 "gastrodigital": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -26649,6 +26768,7 @@
 ],
 "sender_ids": [
 "Francis",
+"Gauster",
 "dreizehn"
 ]
 },
@@ -27307,6 +27427,15 @@
 "Gerken FeWo"
 ]
 },
+"gerlindeperchtmsc": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Physio+Ergo"
+]
+},
 "gerlinger": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -27530,6 +27659,15 @@
 ],
 "sender_ids": [
 "BlaueGans"
+]
+},
+"ghservice": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"FS Feldbach"
 ]
 },
 "gianoi": {
@@ -28600,6 +28738,17 @@
 "GTA"
 ]
 },
+"grapotecheu": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"GrapoTech",
+"Wichteln 26",
+"Wichteln 27"
+]
+},
 "grassingereu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -29101,6 +29250,15 @@
 ],
 "sender_ids": [
 "Bikevienna"
+]
+},
+"gustavesthofer": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"driveME"
 ]
 },
 "gutaiderbichlgemeinntzige": {
@@ -30714,7 +30872,12 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
-"Hit News"
+"Drive-in",
+"Hit News",
+"Korona",
+"Mond",
+"Park",
+"Perla"
 ]
 },
 "hithopesportsbar": {
@@ -31170,6 +31333,15 @@
 ],
 "sender_ids": [
 "HOPI"
+]
+},
+"hoplr": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Hoplr"
 ]
 },
 "hoppsharingdbahoppy": {
@@ -32606,10 +32778,12 @@
 "ikbdeutscheindustriebank": {
 "first_seen": "2026-11-18",
 "providers": [
+"Hutchison Drei Austria GmbH",
 "T-Mobile Austria GmbH"
 ],
 "sender_ids": [
-"IKB"
+"IKB",
+"IKB Bank"
 ]
 },
 "ikeait": {
@@ -33284,6 +33458,15 @@
 "FS Molden"
 ]
 },
+"ingewaldgtl": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"FS Ilz"
+]
+},
 "inggerhardederihrpartnerimhandwerk": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -33300,6 +33483,20 @@
 ],
 "sender_ids": [
 "Jan Heiss"
+]
+},
+"ingmarcjwallinger": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"FoodTable",
+"HTTP500",
+"WallingerOn",
+"YxA",
+"insComers",
+"mountpoint"
 ]
 },
 "ingmarkusfigl": {
@@ -33602,6 +33799,15 @@
 ],
 "sender_ids": [
 "Rosenberg"
+]
+},
+"institutfrfamilienfrderunggemeinntzige": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"IF-Termin"
 ]
 },
 "institutfrhwalddiagnosezentrum": {
@@ -34558,6 +34764,15 @@
 "IWTM"
 ]
 },
+"ixon": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Ayayot"
+]
+},
 "jablotroncloudservices": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -34672,6 +34887,15 @@
 ],
 "sender_ids": [
 "Javea Comp"
+]
+},
+"jaywalker": {
+"first_seen": "2026-12-01",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"STU"
 ]
 },
 "jbgastro": {
@@ -37602,6 +37826,15 @@
 "KrennMario"
 ]
 },
+"kreuzapotheke": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Kreuz-Apo"
+]
+},
 "kreuzwirtbetriebs": {
 "first_seen": "2026-11-20",
 "providers": [
@@ -39265,6 +39498,16 @@
 ],
 "sender_ids": [
 "LGT-NoReply"
+]
+},
+"leypoldgastronomie": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Egidiwirt",
+"Georgenwirt"
 ]
 },
 "leyrergrafbaugesellschaft": {
@@ -41463,6 +41706,15 @@
 "CASH"
 ]
 },
+"mansteinzeitschriftenverlagsgesellschaft": {
+"first_seen": "2026-12-01",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"CASHMagazin"
+]
+},
 "mantatechnologies": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43369,6 +43621,15 @@
 "GerbrachtIT"
 ]
 },
+"michaelgrasmann": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"BMWGrasmann"
+]
+},
 "michaelhufnaglmechatronikservices": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43802,9 +44063,11 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
+"FIRMENSMSat",
 "Missus GmbH",
 "firmensms-T",
-"firmensms1"
+"firmensms1",
+"firmensmsAT"
 ]
 },
 "mitallesgastro": {
@@ -48558,6 +48821,19 @@
 "OptikerBode"
 ]
 },
+"optikfrhlich": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"FROEHLICH",
+"Ihr-Optiker",
+"O-Froehlich",
+"OPTIK-F",
+"Optik-F"
+]
+},
 "optikschrei": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -49130,6 +49406,15 @@
 "Orkla+IT"
 ]
 },
+"orlendeutschland": {
+"first_seen": "2026-12-01",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"TANKSTAR"
+]
+},
 "orlenunipetrolrpa": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -49272,6 +49557,15 @@
 ],
 "sender_ids": [
 "OSSEBO"
+]
+},
+"otheaterorchester": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"OOE TOG"
 ]
 },
 "otherstories": {
@@ -50410,6 +50704,15 @@
 ],
 "sender_ids": [
 "Pen Store"
+]
+},
+"pentabank": {
+"first_seen": "2026-12-01",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"Penta_Bank"
 ]
 },
 "pentiredrinks": {
@@ -56454,6 +56757,15 @@
 "HorchRest"
 ]
 },
+"restaurantboutiquepensionjgerwirtinhandreassalvenmoser": {
+"first_seen": "2026-12-01",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Jaegerwirt"
+]
+},
 "restaurantekmneupertgastronomie": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -56478,7 +56790,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Stern"
+"Stern",
+"Stern1110"
 ]
 },
 "restaurantwaldesruh": {
@@ -56601,6 +56914,15 @@
 "REVRENT"
 ]
 },
+"revorsammelstiftung": {
+"first_seen": "2026-12-01",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"revor_swiss"
+]
+},
 "rewagregensburgerenergieuwasserversorgung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -56608,6 +56930,15 @@
 ],
 "sender_ids": [
 "REWAG"
+]
+},
+"reweinternational": {
+"first_seen": "2026-12-01",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"REWE Group"
 ]
 },
 "rgoexpert": {
@@ -61655,6 +61986,15 @@
 "sonic"
 ]
 },
+"sonnenapothekemaglembeck": {
+"first_seen": "2026-12-01",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"SONNENAPO"
+]
+},
 "sonnenapothekemiemingmagpharmeder": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62799,6 +63139,15 @@
 "SU OOE"
 ]
 },
+"sportunionsalzburg": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"SU-Salzburg"
+]
+},
 "sportunionsteiermark": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62815,6 +63164,15 @@
 ],
 "sender_ids": [
 "SU TIROL"
+]
+},
+"sportunionvorarlberg": {
+"first_seen": "2026-12-01",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"SU-Vorarlb"
 ]
 },
 "sportzentrumgstaad": {
@@ -65959,6 +66317,7 @@
 "Hutchison Drei Austria GmbH"
 ],
 "sender_ids": [
+"E-oskrba",
 "TelekomVPN"
 ]
 },
@@ -66999,9 +67358,11 @@
 "tirolkliniken": {
 "first_seen": "2026-11-18",
 "providers": [
+"A1 Telekom Austria Aktiengesellschaft",
 "LINK Mobility Austria GmbH"
 ],
 "sender_ids": [
+"TirKliniken",
 "klinikenSMS"
 ]
 },
@@ -74526,9 +74887,11 @@
 "webmedeinternetserviceek": {
 "first_seen": "2026-11-18",
 "providers": [
+"A1 Telekom Austria Aktiengesellschaft",
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"TeamMessage",
 "web-me"
 ]
 },
@@ -74907,6 +75270,15 @@
 ],
 "sender_ids": [
 "Wheely"
+]
+},
+"whelm": {
+"first_seen": "2026-12-01",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"WHELM"
 ]
 },
 "whereiz": {
@@ -77271,8 +77643,8 @@
 ]
 }
 },
-"last_post_date": "2026-11-30",
-"last_run": "2026-11-30T17:09:38+00:00",
+"last_post_date": "2026-12-01",
+"last_run": "2026-12-01T06:32:29+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
