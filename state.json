@@ -13912,6 +13912,15 @@
 "AvisoLISBOA"
 ]
 },
+"cmcom": {
+"first_seen": "2026-12-02",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"CM"
+]
+},
 "cmcstyle": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -22812,6 +22821,15 @@
 "ITandTEL"
 ]
 },
+"examplecompany": {
+"first_seen": "2026-12-02",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ExampleID"
+]
+},
 "exclusivecarsvertriebs": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -24353,6 +24371,15 @@
 ],
 "sender_ids": [
 "FinaInfo"
+]
+},
+"finannsprvar": {
+"first_seen": "2026-12-02",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"FSCR"
 ]
 },
 "finansiafakturatjnst": {
@@ -27587,6 +27614,15 @@
 ],
 "sender_ids": [
 "GSZ-OOE"
+]
+},
+"gewerkschaftffentlicherdienstkrnten": {
+"first_seen": "2026-12-02",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"ktnGOED"
 ]
 },
 "gewerkschaftgpa": {
@@ -33817,6 +33853,15 @@
 ],
 "sender_ids": [
 "Fruehwald"
+]
+},
+"institutfrmagnetresonanztomographiecomputertomographie": {
+"first_seen": "2026-12-02",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"MR-Steyr"
 ]
 },
 "instituttforenergiteknikk": {
@@ -49598,9 +49643,12 @@
 "otpbankadd": {
 "first_seen": "2026-11-18",
 "providers": [
+"Hutchison Drei Austria GmbH",
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"OTP Banka",
+"OTPBANKA",
 "OTPbanka"
 ]
 },
@@ -53693,6 +53741,16 @@
 "RynekPierwo",
 "Weryfikacja",
 "r_pierwotny"
+]
+},
+"proptik": {
+"first_seen": "2026-12-02",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"KLEEMANN",
+"TRENDEYES"
 ]
 },
 "propup": {
@@ -61288,6 +61346,15 @@
 "SkywareGr"
 ]
 },
+"sleepo": {
+"first_seen": "2026-12-02",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Sleepo"
+]
+},
 "slgastro": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -68364,6 +68431,15 @@
 ],
 "sender_ids": [
 "TripStax"
+]
+},
+"trisor": {
+"first_seen": "2026-12-02",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"TRISOR"
 ]
 },
 "trkischislamvereinfkulturelleusozialezusammenarbeitinmauthausen": {
@@ -77644,7 +77720,7 @@
 }
 },
 "last_post_date": "2026-12-02",
-"last_run": "2026-12-02T00:02:22+00:00",
+"last_run": "2026-12-02T06:32:32+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
