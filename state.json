@@ -82,7 +82,8 @@
 "25 Personal",
 "25Personal",
 "25personald",
-"25personalg"
+"25personalg",
+"JOB TIME"
 ]
 },
 "2bmsoftware": {
@@ -230,6 +231,15 @@
 ],
 "sender_ids": [
 "STARWETTEN"
+]
+},
+"5starsapartmentsspzoo": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"5-Stars Apt"
 ]
 },
 "69games": {
@@ -1296,6 +1306,15 @@
 ],
 "sender_ids": [
 "agilion"
+]
+},
+"agrardata": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"RBSTK"
 ]
 },
 "agrifutura": {
@@ -2411,6 +2430,15 @@
 ],
 "sender_ids": [
 "All Quiet"
+]
+},
+"allrightcom": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"All Right"
 ]
 },
 "allshares": {
@@ -4060,7 +4088,9 @@
 "sender_ids": [
 "AP Support",
 "Allyz",
-"InfoAP"
+"InfoAP",
+"Pannenhilfe",
+"Service"
 ]
 },
 "apsolutionssterreichischezweigniederlassung": {
@@ -4279,6 +4309,15 @@
 ],
 "sender_ids": [
 "aReal"
+]
+},
+"arelionsweden": {
+"first_seen": "2026-12-04",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Arelion"
 ]
 },
 "arenadentaldoo": {
@@ -5048,6 +5087,15 @@
 "AUDI-Ingo"
 ]
 },
+"audizentrumkiel": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"AUDI Kiel"
+]
+},
 "augenarztdrandreasgschliesser": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -5501,7 +5549,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"AH_Ebser"
+"AH_Ebser",
+"Autocenter"
 ]
 },
 "autohauseissner": {
@@ -5731,6 +5780,15 @@
 "Kfz-Lindner"
 ]
 },
+"autohauslindnerhof": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"PIA Wels"
+]
+},
 "autohausmalang": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -5921,7 +5979,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"AH_Reichl"
+"AH_Reichl",
+"SKODA Team"
 ]
 },
 "autohausreiser": {
@@ -7369,6 +7428,15 @@
 "JetBank"
 ]
 },
+"bankakombtaretregtaresha": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BKT"
+]
+},
 "bankcler": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -7518,10 +7586,12 @@
 "bankmillenniumspkaakcyjna": {
 "first_seen": "2026-11-18",
 "providers": [
-"A1 Telekom Austria Aktiengesellschaft"
+"A1 Telekom Austria Aktiengesellschaft",
+"MASS Response Service GmbH"
 ],
 "sender_ids": [
-"MilleSMS"
+"MilleSMS",
+"Millenium"
 ]
 },
 "banknyrt": {
@@ -8377,6 +8447,15 @@
 ],
 "sender_ids": [
 "Localynk"
+]
+},
+"benjaminmichaelmayrhubernahbar": {
+"first_seen": "2026-12-04",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"Nahbar"
 ]
 },
 "bensbergerbank": {
@@ -9450,7 +9529,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Birgit S"
+"Birgit S",
+"BirgitS"
 ]
 },
 "birkenessparebank": {
@@ -10017,6 +10097,16 @@
 "Blueground"
 ]
 },
+"bluestarferriessinglemembermaritimesa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BSF-ANEK",
+"WK MFA"
+]
+},
 "bluezone": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -10343,6 +10433,15 @@
 ],
 "sender_ids": [
 "Bonnier"
+]
+},
+"bono": {
+"first_seen": "2026-12-04",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"BONO"
 ]
 },
 "bonverwin": {
@@ -10875,6 +10974,15 @@
 ],
 "sender_ids": [
 "Brezzels"
+]
+},
+"brglegarage": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Montfortgar"
 ]
 },
 "bridgetec": {
@@ -11709,10 +11817,12 @@
 "c9groupo": {
 "first_seen": "2026-11-18",
 "providers": [
+"MASS Response Service GmbH",
 "Vonage B.V."
 ],
 "sender_ids": [
-"C9GROUP"
+"C9GROUP",
+"Clasora"
 ]
 },
 "caafsicurezzafiscale": {
@@ -14076,6 +14186,24 @@
 "coeoInkasso"
 ]
 },
+"coiffeurgonnpetro": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GonnPetro"
+]
+},
+"coiffeurhartl": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Hartl"
+]
+},
 "coldline": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -14801,6 +14929,16 @@
 "CratechAuth"
 ]
 },
+"crditoagrcolaservioscentrodeserviospartilhadosace": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"CAgricola",
+"cagricola"
+]
+},
 "creaclass": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -15260,7 +15398,8 @@
 "Daibauhu",
 "Daibaupl",
 "Daibauro",
-"Daibausk"
+"Daibausk",
+"eMajstor"
 ]
 },
 "daimlertruck": {
@@ -16344,6 +16483,15 @@
 "Perg65922"
 ]
 },
+"dergrabmllerhaarsalon": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Grabmueller"
+]
+},
 "derhambruschinhmartinhudelist": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -16779,6 +16927,24 @@
 ],
 "sender_ids": [
 "ddfamily"
+]
+},
+"diamondclubottenstein": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Diamond CO"
+]
+},
+"diamondcountryclubatzenbrugg": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DiamondClub"
 ]
 },
 "diaretailespaasau": {
@@ -18010,6 +18176,15 @@
 "Neuro11"
 ]
 },
+"drameliaterziyskaposer": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DrTerziyska"
+]
+},
 "drandreasgrimmgrimmsthetik": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -18505,6 +18680,15 @@
 "DrGores"
 ]
 },
+"drhannahmarka": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DrMarka"
+]
+},
 "drhansiflorentina": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -18522,6 +18706,15 @@
 ],
 "sender_ids": [
 "InternistBN"
+]
+},
+"drheidimariaaltrichter": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DrAltricht"
 ]
 },
 "drhemmastraussmsc": {
@@ -18664,6 +18857,15 @@
 "Dr Cerny"
 ]
 },
+"drjulianminich": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DrMinichKFO"
+]
+},
 "drkkreisverbandmarburggiessenev": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -18798,6 +19000,15 @@
 ],
 "sender_ids": [
 "DrSunjara"
+]
+},
+"drmartinapaulus": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dr Paulus"
 ]
 },
 "drmartinarnhofihrorthopde": {
@@ -19235,6 +19446,15 @@
 "Dr Sibaei"
 ]
 },
+"drnazaninnoroozkhan": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dr NN"
+]
+},
 "drnedatrivic": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -19324,6 +19544,15 @@
 "sender_ids": [
 "Dr  Beyers",
 "Dr Beyers"
+]
+},
+"drpiuslukasjungblut": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ZahnarztDrJ"
 ]
 },
 "drrdlerdrschnbauergruppenpraxisfrradiologie": {
@@ -19907,6 +20136,15 @@
 ],
 "sender_ids": [
 "Fahr Rudi"
+]
+},
+"easydriversfahrschulerudidornbirn": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ED Rudi"
 ]
 },
 "easydriverswaidhofen": {
@@ -21119,6 +21357,15 @@
 "DonauRest"
 ]
 },
+"elisabethseidlschritliserallesfrdieschnheit": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Eli Seidl"
+]
+},
 "elitgymiskarpnck": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -22052,7 +22299,8 @@
 "sender_ids": [
 "EBSparkasse",
 "ErsteBank",
-"ErsteFS"
+"ErsteFS",
+"Fileshare"
 ]
 },
 "ertgdoo": {
@@ -22311,6 +22559,15 @@
 ],
 "sender_ids": [
 "ETA sk"
+]
+},
+"etennissaas": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"eTennis"
 ]
 },
 "ethnohealthgroup": {
@@ -23020,6 +23277,15 @@
 "EXPRESSCAR"
 ]
 },
+"expressspzoo": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"EXPRESS"
+]
+},
 "expresstransfer": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23252,6 +23518,24 @@
 "FSAltoAdige"
 ]
 },
+"fahrschuleamcampusinhchristianvereby": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"FS AmCampus"
+]
+},
+"fahrschuleaspanginhabersusannefreilerhaltau": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"FS Aspang"
+]
+},
 "fahrschuleaspernkarlschlossereu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23259,6 +23543,15 @@
 ],
 "sender_ids": [
 "FS Aspern"
+]
+},
+"fahrschuleaviainhmariojatic": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"FS Avia"
 ]
 },
 "fahrschuleburtscheringnenning": {
@@ -23755,6 +24048,15 @@
 ],
 "sender_ids": [
 "Speck-Alm"
+]
+},
+"familiehatzlgesbrhofladenhatzl": {
+"first_seen": "2026-12-04",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"Hatzl"
 ]
 },
 "fanasparebank": {
@@ -24455,6 +24757,15 @@
 "Sifo"
 ]
 },
+"figolant": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Figolant"
+]
+},
 "figurattispolkazograniczonaodpowiedzialnoscia": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -24619,6 +24930,15 @@
 "FINEST"
 ]
 },
+"fingemi": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GC Arzaga"
+]
+},
 "fingo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -24764,6 +25084,7 @@
 ],
 "sender_ids": [
 "21bitcoin",
+"21bitcoinAT",
 "FIORDigital"
 ]
 },
@@ -25740,7 +26061,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"PANDAPARKEN"
+"PANDAPARKEN",
+"Pandaparken"
 ]
 },
 "fpfellnhoferpartner": {
@@ -26187,6 +26509,17 @@
 "UnderCut"
 ]
 },
+"friseurschneideraum": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SR",
+"SR Buers",
+"SRBuers"
+]
+},
 "friseurstruwwelpeter": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -26203,6 +26536,15 @@
 ],
 "sender_ids": [
 "Kuenstle"
+]
+},
+"friseurteamingeborg": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Friseurteam"
 ]
 },
 "friseurzehetner": {
@@ -27180,6 +27522,16 @@
 "GemeindeSch"
 ]
 },
+"gemeindesee": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GemeindeSee",
+"InfoSMS See"
+]
+},
 "gemeindeterlan": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -27669,6 +28021,15 @@
 ],
 "sender_ids": [
 "Getawayvans"
+]
+},
+"getbestpersonalservice": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Jobbridge"
 ]
 },
 "gete": {
@@ -28436,6 +28797,15 @@
 "Am Katzberg"
 ]
 },
+"golfanlagedeutschlandsberg": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SFrauenthal"
+]
+},
 "golfanlagenweiland": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -28443,7 +28813,14 @@
 ],
 "sender_ids": [
 "Bachgrund",
+"Batzenhof",
 "Dackenheim",
+"GC Biblis",
+"GC Dreihof",
+"GC Mannheim",
+"GC Rennbahn",
+"GP Trages",
+"Gc Kiawah",
 "Gernsheim",
 "St Wendel"
 ]
@@ -28584,6 +28961,15 @@
 "GCRasmushof"
 ]
 },
+"golfplatzerrichtungsverwaltungsges": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GC Tassilo"
+]
+},
 "golfplatzkronstorfsteyrbetriebs": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -28593,6 +28979,16 @@
 "GPMetzenhof"
 ]
 },
+"golfpoint": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"schoenfeld",
+"schoenfeld9"
+]
+},
 "golfsenzaconfinitarvisio": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -28600,6 +28996,15 @@
 ],
 "sender_ids": [
 "GC Tarvisio"
+]
+},
+"golfthermenresortstegersbachbetriebs": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GCGSchaukel"
 ]
 },
 "gomobee": {
@@ -29634,6 +30039,15 @@
 "ConnyThaler"
 ]
 },
+"haarstylingbyjasmin": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Haarstyling"
+]
+},
 "haarwerkbairhuber": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -29735,13 +30149,23 @@
 "hagebau"
 ]
 },
+"hairbeermann": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Beermann"
+]
+},
 "haircuttershairstyleservicesalonoedt": {
 "first_seen": "2026-11-18",
 "providers": [
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"HC Oedt"
+"HC Oedt",
+"HCOedt"
 ]
 },
 "haircuttershssdionysen": {
@@ -29756,6 +30180,15 @@
 "HCDionysen",
 "HCLinz",
 "HCTraun"
+]
+},
+"hairmonybymonikasammer": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Hairmony"
 ]
 },
 "hajus": {
@@ -30248,6 +30681,15 @@
 "HDREY"
 ]
 },
+"headlounge": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"headLounge"
+]
+},
 "headstrong": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -30498,6 +30940,15 @@
 ],
 "sender_ids": [
 "Heliotherm"
+]
+},
+"hellenicseawayssinglemembermaritimesa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"HSW"
 ]
 },
 "hellmutruck": {
@@ -30783,6 +31234,15 @@
 "MooHero"
 ]
 },
+"heroldbusinessdata": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Herold"
+]
+},
 "herzberghaftungsbeschrnkt": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -30902,6 +31362,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"API-Control",
 "H & F",
 "H&FPersonal"
 ]
@@ -31152,6 +31613,15 @@
 ],
 "sender_ids": [
 "HMS"
+]
+},
+"hmwindischgarstnergolfplatz": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GC Dilly"
 ]
 },
 "hnogpdrkoflerdrlessel": {
@@ -32333,6 +32803,15 @@
 "2Rad Hummel"
 ]
 },
+"hundesalonmelanie": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Hundesalon"
+]
+},
 "hundeschuledogssteiermark": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -32348,7 +32827,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Dog-Styling"
+"Dog-Styling",
+"Melanie"
 ]
 },
 "hupac": {
@@ -32593,6 +33073,15 @@
 ],
 "sender_ids": [
 "ibsettle"
+]
+},
+"ibsinformationssysteme": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Thepla"
 ]
 },
 "icebitconsulting": {
@@ -33143,6 +33632,15 @@
 ],
 "sender_ids": [
 "IMCD_WH"
+]
+},
+"imlauerhotelrestaurant": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GC Pichlarn"
 ]
 },
 "immersight": {
@@ -33884,6 +34382,15 @@
 "Hammas"
 ]
 },
+"innovationconsulting": {
+"first_seen": "2026-12-04",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"Innocon"
+]
+},
 "innovationgastro": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -33892,6 +34399,15 @@
 "sender_ids": [
 "UMA",
 "insHaas"
+]
+},
+"innovatise": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MyFitApp"
 ]
 },
 "innovativesalestm": {
@@ -35408,6 +35924,15 @@
 "Joanneum JR"
 ]
 },
+"joanniskiriazis": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dr Kiriazis"
+]
+},
 "jobfactorypersonalservice": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -36510,7 +37035,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"KarinKohler"
+"KarinKohler",
+"Shiatsu KK"
 ]
 },
 "karinstaudinger": {
@@ -36591,7 +37117,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"K&MPersonal"
+"K&MPersonal",
+"Karriere"
 ]
 },
 "kasabeautytrade": {
@@ -36917,6 +37444,15 @@
 ],
 "sender_ids": [
 "WaldcafeKR"
+]
+},
+"kernzonehairstudio": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Kernzone"
 ]
 },
 "kerschbaumerrechtsanwalts": {
@@ -37396,6 +37932,15 @@
 ],
 "sender_ids": [
 "KlassWagen"
+]
+},
+"klausohrhallinger": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"7HE"
 ]
 },
 "klearlendingad": {
@@ -38109,6 +38654,15 @@
 "KREUZWIRT"
 ]
 },
+"krijcoscs": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"POWER"
+]
+},
 "krispolspolkazograniczonaodpowiedzialnoscia": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38348,6 +38902,15 @@
 "Urbankeller"
 ]
 },
+"kummert": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"can3D"
+]
+},
 "kungsbergetfritidsanlggningar": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38538,6 +39101,15 @@
 ],
 "sender_ids": [
 "SOS kaimai"
+]
+},
+"labiosthetiquelinz": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"bachmayr"
 ]
 },
 "laboratoireketterthill": {
@@ -39930,7 +40502,9 @@
 "sender_ids": [
 "LLB AG",
 "LLB CheckMK",
-"LLB Guest"
+"LLB Guest",
+"LLB-Guest",
+"LLB_CheckMK"
 ]
 },
 "liechtensteinischelandesbanksterreich": {
@@ -40129,6 +40703,15 @@
 ],
 "sender_ids": [
 "LINDNER"
+]
+},
+"lindnervillach": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Vw Service"
 ]
 },
 "lindwurmapothekemagpharmkadlezmagpharmheinzkadlez": {
@@ -40938,6 +41521,15 @@
 "LPP GmbH"
 ]
 },
+"lppsasinsay": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Sinsay"
+]
+},
 "lppspolkaakcyjna": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -41095,6 +41687,15 @@
 ],
 "sender_ids": [
 "Haudum"
+]
+},
+"lukaszant": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"VITALCLUB"
 ]
 },
 "lumalife": {
@@ -42623,6 +43224,15 @@
 "Maurerwirt"
 ]
 },
+"mauthner": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"AH-Mauthner"
+]
+},
 "mavaconsultingeu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -42984,6 +43594,15 @@
 ],
 "sender_ids": [
 "MSF AT"
+]
+},
+"mdelfein": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Maedelfein"
 ]
 },
 "mecoit": {
@@ -43577,6 +44196,7 @@
 "sender_ids": [
 "AlticeMeo",
 "MEO",
+"Moey",
 "SAPO",
 "SAPO Mail",
 "VOA",
@@ -43718,6 +44338,15 @@
 ],
 "sender_ids": [
 "Ihre Merkur"
+]
+},
+"merztherapeutics": {
+"first_seen": "2026-12-04",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"iFLEXO"
 ]
 },
 "mesmo": {
@@ -44132,6 +44761,15 @@
 "Miles&More"
 ]
 },
+"militaryplspzoo": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MILITARY"
+]
+},
 "milleisbanqueprive": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -44241,6 +44879,16 @@
 ],
 "sender_ids": [
 "DigiSeniori"
+]
+},
+"ministryofdigitalgovernance": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GOVGR",
+"MINDG GSIS"
 ]
 },
 "ministryoftheinteriorandpublicadministration": {
@@ -44661,7 +45309,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Eschenried"
+"Eschenried",
+"GutHaeusern"
 ]
 },
 "mndenergie": {
@@ -44862,6 +45511,15 @@
 "IBridge"
 ]
 },
+"moia": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MOIA"
+]
+},
 "moleqlar": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -45035,6 +45693,15 @@
 ],
 "sender_ids": [
 "Flubachalm"
+]
+},
+"montfortgaragebrs": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Fa_Scania"
 ]
 },
 "montify": {
@@ -45523,10 +46190,12 @@
 "mstatsa": {
 "first_seen": "2026-11-18",
 "providers": [
-"A1 Telekom Austria Aktiengesellschaft"
+"A1 Telekom Austria Aktiengesellschaft",
+"MASS Response Service GmbH"
 ],
 "sender_ids": [
-"MSTAT"
+"MSTAT",
+"Omni"
 ]
 },
 "mswpartnersmbb": {
@@ -45863,10 +46532,12 @@
 "myclubs": {
 "first_seen": "2026-11-18",
 "providers": [
+"MASS Response Service GmbH",
 "Vonage B.V."
 ],
 "sender_ids": [
-"MYCLUBS"
+"MYCLUBS",
+"SPORTPASS"
 ]
 },
 "mydailydriv": {
@@ -46076,6 +46747,15 @@
 "Nadien Kern"
 ]
 },
+"nadineschott": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dr Schott"
+]
+},
 "nadlingerhandelsges": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -46215,6 +46895,17 @@
 "NKS110TEST"
 ]
 },
+"nationalbankofgreecesa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ETE",
+"I-BANK",
+"NBG"
+]
+},
 "nationaldeafchildrenssociety": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -46342,6 +47033,7 @@
 ],
 "sender_ids": [
 "Couts",
+"Coutts",
 "NatWest",
 "NatWestInt",
 "RBS",
@@ -46427,6 +47119,15 @@
 ],
 "sender_ids": [
 "Nelly"
+]
+},
+"nemeth": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GRichardhof"
 ]
 },
 "nemocnicevbojnicch": {
@@ -46962,6 +47663,15 @@
 ],
 "sender_ids": [
 "Medria"
+]
+},
+"newsphonehellassa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"eAuction"
 ]
 },
 "newvoiceinternational": {
@@ -48446,9 +49156,11 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"INFRAwetter",
 "OEBB",
 "OEBB HR CC",
 "OEBB_REM",
+"WEGFINDER",
 "infrawetter",
 "oebb",
 "oebb hr cc",
@@ -49889,6 +50601,15 @@
 "Osmanovic"
 ]
 },
+"ossighairstylebeauty": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Ossig"
+]
+},
 "osteopathierobertwilke": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -50252,6 +50973,15 @@
 "sender_ids": [
 "Moire",
 "PalaisMoire"
+]
+},
+"paleologossa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"FERRIESGR"
 ]
 },
 "paleta": {
@@ -50954,6 +51684,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"BEFUNDEXPR",
 "BefundExpr",
 "CARE01",
 "CARE01 ADMS",
@@ -50962,14 +51693,21 @@
 "CARE01 NTFY",
 "CARE01 PIN",
 "CARE01 REM",
+"CARE01 TRMN",
 "CARE01 Trmn",
 "Care01",
+"Care01 BEST",
+"Care01 Best",
+"Care01 TRMN",
 "Care01 Trmn",
+"HELGA",
 "HELGA - APP",
 "HELGA APP",
+"HELGA-APP",
 "Helga App",
 "Helga-App",
 "PEACEQUARE",
+"helga app",
 "helga at",
 "helga-app",
 "helga-at"
@@ -52009,6 +52747,15 @@
 ],
 "sender_ids": [
 "SorryMama"
+]
+},
+"piraeusbanksa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Piraeus"
 ]
 },
 "pirkanmaanhyvinvointialue": {
@@ -53099,7 +53846,8 @@
 "Fa Meisner",
 "SKODA_Team",
 "ServiceCube",
-"Vw-Service"
+"Vw-Service",
+"carlog"
 ]
 },
 "porscheinterauto": {
@@ -54100,7 +54848,8 @@
 "sender_ids": [
 "ProSolAT",
 "ProSolution",
-"WORKEXPERT"
+"WORKEXPERT",
+"WorkExpert"
 ]
 },
 "prosperityfinancialservices": {
@@ -55913,12 +56662,15 @@
 "raiffeiseninformatikgmh": {
 "first_seen": "2026-11-18",
 "providers": [
-"LINK Mobility Austria GmbH"
+"LINK Mobility Austria GmbH",
+"MASS Response Service GmbH"
 ],
 "sender_ids": [
 "R-IT",
 "RBI-AG",
-"Raiffeisen"
+"Raiffeisen",
+"SMS Center",
+"VKB Bank"
 ]
 },
 "raiffeiseninformationservicescrl": {
@@ -57347,6 +58099,17 @@
 "REWE Group"
 ]
 },
+"reweinternationaldienstleistungsgesellschaft": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BILLA",
+"JOE-CLUB",
+"PENNY"
+]
+},
 "rgoexpert": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -58150,6 +58913,15 @@
 "ROSSMANN"
 ]
 },
+"rossmannsupermarketydrogeryjnepolskaspkazograniczonodpowiedzialnoci": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ROSSMANN PL"
+]
+},
 "rostify": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -58396,6 +59168,15 @@
 ],
 "sender_ids": [
 "Rumi"
+]
+},
+"rundhairum": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Rundhairum"
 ]
 },
 "rundum": {
@@ -58790,6 +59571,15 @@
 "SAAG Fsms"
 ]
 },
+"saloningerannersdorf": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SalonInge"
+]
+},
 "salonkeesa": {
 "first_seen": "2026-11-20",
 "providers": [
@@ -58815,6 +59605,15 @@
 ],
 "sender_ids": [
 "MichelZiada"
+]
+},
+"salonpoellkufstein": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SalonPoell"
 ]
 },
 "salonzickzackderkronbichlerheidi": {
@@ -59406,6 +60205,15 @@
 "ScaniaIT"
 ]
 },
+"scaniakalsdorf": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Lindner"
+]
+},
 "sceafonduguespradugues": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -59520,7 +60328,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Schein Welt"
+"Schein Welt",
+"Schein-Welt"
 ]
 },
 "schelhammercapitalbank": {
@@ -61621,6 +62430,15 @@
 "SkiStar"
 ]
 },
+"sklepkameleonspzoo": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Kameleon"
+]
+},
 "sknesdjurparkresort": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -63655,6 +64473,16 @@
 "Sprad"
 ]
 },
+"sprengerderfrisr": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SPRENGERBu",
+"SPRENGERSc"
+]
+},
 "sprintbox": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -63706,8 +64534,10 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"GVV-Stmk",
 "JG-Stmk",
 "Max-Lercher",
+"RI-Stmk",
 "SPOE-Frauen",
 "SPOE-Stmk"
 ]
@@ -64184,6 +65014,15 @@
 "sf doppler"
 ]
 },
+"startupfahrschuleschnbrunninhjosefbroz": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"startup fs"
+]
+},
 "stastawirtshaus": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -64554,7 +65393,8 @@
 "PRO-GE",
 "oegb vida",
 "oegb-vida",
-"vida"
+"vida",
+"younion"
 ]
 },
 "sterreichischergolfverbandgv": {
@@ -64671,6 +65511,27 @@
 "NRK Spende",
 "NRKSMS",
 "OeRK-N",
+"OeRK-N AL",
+"OeRK-N AM",
+"OeRK-N ATZ",
+"OeRK-N BG",
+"OeRK-N BL",
+"OeRK-N BN",
+"OeRK-N ERR",
+"OeRK-N G",
+"OeRK-N GD",
+"OeRK-N GF",
+"OeRK-N GL",
+"OeRK-N GW",
+"OeRK-N HA",
+"OeRK-N HB",
+"OeRK-N HF",
+"OeRK-N HL",
+"OeRK-N HO",
+"OeRK-N HZBG",
+"OeRK-N HuS",
+"OeRK-N KB",
+"OeRK-N KI",
 "OeRK-N KL",
 "OeRK-N KO",
 "OeRK-N KS",
@@ -64695,6 +65556,7 @@
 "OeRK-N STP",
 "OeRK-N SV",
 "OeRK-N SW",
+"OeRK-N TEST",
 "OeRK-N TT",
 "OeRK-N TU",
 "OeRK-N WE",
@@ -64703,11 +65565,13 @@
 "OeRK-N WY",
 "OeRK-N YB",
 "OeRK-N ZD",
+"OeRK-N ZI",
 "OeRK-N ZT",
 "RKNOE",
 "ROTES KREUZ",
 "ROTESKREUZ",
-"Rotes Kreuz"
+"Rotes Kreuz",
+"Ziersdorf"
 ]
 },
 "sterreichischesroteskreuzlandesverbandobersterreich": {
@@ -65102,6 +65966,15 @@
 "Strussnig"
 ]
 },
+"strzlingergastro": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DEIN GCPERG"
+]
+},
 "sttznerpersonal": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -65393,6 +66266,15 @@
 "Alphanet"
 ]
 },
+"superfastferriessinglemembermaritimesa": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SFF"
+]
+},
 "superprof": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -65597,12 +66479,22 @@
 "KemI"
 ]
 },
+"sweetseedssl": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SWEET SEEDS"
+]
+},
 "swholding": {
 "first_seen": "2026-11-18",
 "providers": [
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"JobComplete",
 "SW Holding"
 ]
 },
@@ -66329,6 +67221,15 @@
 "TAUERN-FIN"
 ]
 },
+"tauerngolf": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GC Radstadt"
+]
+},
 "tauernworldbetriebs": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -66835,6 +67736,16 @@
 ],
 "sender_ids": [
 "TeleTronic"
+]
+},
+"telfytelecomslu": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"TELFY",
+"Telfy"
 ]
 },
 "teliafinlandoyj": {
@@ -70114,6 +71025,15 @@
 "Coverflex"
 ]
 },
+"universalmusic": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"badmomzjay"
+]
+},
 "universidadeuropeademadridsau": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -71493,6 +72413,15 @@
 ],
 "sender_ids": [
 "BS-CH"
+]
+},
+"verybloom": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Bergamotte"
 ]
 },
 "verzevieri": {
@@ -74118,6 +75047,15 @@
 "VW Berlin"
 ]
 },
+"volkswagenautomobilecharlottenburgberlin": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"VW-Franklin"
+]
+},
 "volkswagenautomobilehannover": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -76589,6 +77527,15 @@
 "WOLT"
 ]
 },
+"wolterskluwernv": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MFACode"
+]
+},
 "wolterskluwertechnology": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -77647,6 +78594,15 @@
 "3zahnaerzte"
 ]
 },
+"zahnteamalpin": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dr Hatzky"
+]
+},
 "zakladstolarskiskibazbigniew": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -77951,6 +78907,15 @@
 "ZIRO"
 ]
 },
+"zismetallpersonal": {
+"first_seen": "2026-12-04",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ZIS M&P"
+]
+},
 "zisterzienserabteistiftheiligenkreuzwirtschaftsbetriebe": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -78172,8 +79137,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-03",
-"last_run": "2026-12-03T08:44:14+00:00",
+"last_post_date": "2026-12-04",
+"last_run": "2026-12-04T06:07:46+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
