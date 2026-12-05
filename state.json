@@ -940,6 +940,15 @@
 "Milenkovics"
 ]
 },
+"adlerapothekeinhabermagpharmberndmilenkovicseu": {
+"first_seen": "2026-12-05",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"AdlerKosmet"
+]
+},
 "admincontrol": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11439,7 +11448,8 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
-"MIKROZENSUS"
+"MIKROZENSUS",
+"STATISTIKat"
 ]
 },
 "bundesdruckerei": {
@@ -14542,6 +14552,15 @@
 ],
 "sender_ids": [
 "BlaBlaCar"
+]
+},
+"comverga": {
+"first_seen": "2026-12-05",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"CMV-GO"
 ]
 },
 "condorflugdienst": {
@@ -25808,7 +25827,8 @@
 "FSW-Termin",
 "Wien 1450",
 "geburtsinfo",
-"oncare"
+"oncare",
+"oncare wien"
 ]
 },
 "fonio": {
@@ -30423,7 +30443,8 @@
 "LINK Mobility Austria GmbH"
 ],
 "sender_ids": [
-"HAPPINESS"
+"HAPPINESS",
+"REZZO"
 ]
 },
 "happn": {
@@ -54485,6 +54506,15 @@
 "Printler"
 ]
 },
+"prioritaresthlm": {
+"first_seen": "2026-12-05",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"PRIORITAIRE"
+]
+},
 "prishtinaticketschweiz": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62721,6 +62751,15 @@
 ],
 "sender_ids": [
 "smeBank"
+]
+},
+"smiledirectversicherungenzweigniederlassungderhelvetia": {
+"first_seen": "2026-12-05",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"SMILE"
 ]
 },
 "smilingzahnordinationamschwedenplatzdrjakobpolzer": {
@@ -75074,6 +75113,15 @@
 "VW Weinheim"
 ]
 },
+"volkswagenrentingsa": {
+"first_seen": "2026-12-05",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"VWRenting"
+]
+},
 "volopafinancialservicesscotland": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79137,8 +79185,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-04",
-"last_run": "2026-12-04T16:06:41+00:00",
+"last_post_date": "2026-12-05",
+"last_run": "2026-12-05T06:31:48+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
