@@ -141,6 +141,15 @@
 "2waySMS"
 ]
 },
+"360degreessoftwarehaftungsbeschrnkt": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"circles-app"
+]
+},
 "360paymentsolutions": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -441,6 +450,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"CONTAINERON",
 "ContainerOn"
 ]
 },
@@ -680,6 +690,15 @@
 ],
 "sender_ids": [
 "ACO Ahlmann"
+]
+},
+"acorporation": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"aGYM"
 ]
 },
 "acostaflavorsfactory": {
@@ -2102,6 +2121,7 @@
 ],
 "sender_ids": [
 "ALEXSTEMER",
+"PARTYSPASS",
 "PartySpass"
 ]
 },
@@ -3430,6 +3450,15 @@
 "Scalet"
 ]
 },
+"angelusalphabeteiligungen": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Angelus"
+]
+},
 "animalhotelsspolkazograniczonaodpowiedzialnoscia": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -3572,6 +3601,15 @@
 ],
 "sender_ids": [
 "anvone"
+]
+},
+"anwaltdeservices": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"PLAI"
 ]
 },
 "anymessage": {
@@ -3725,6 +3763,15 @@
 ],
 "sender_ids": [
 "ApolloOptik"
+]
+},
+"apollosoftwareinnovation": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"APOLLO"
 ]
 },
 "apotek1gruppen": {
@@ -5030,6 +5077,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"PN Code",
 "PropNow"
 ]
 },
@@ -6639,6 +6687,7 @@
 ],
 "sender_ids": [
 "AERLINGUS",
+"BA SMS",
 "Vueling"
 ]
 },
@@ -7189,6 +7238,15 @@
 ],
 "sender_ids": [
 "Delikateso"
+]
+},
+"bancacomercialaromanasa": {
+"first_seen": "2026-12-08",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"BCR"
 ]
 },
 "bancadicividalesocietbenefit": {
@@ -9906,6 +9964,16 @@
 "Bleap"
 ]
 },
+"bleekensoftware": {
+"first_seen": "2026-12-08",
+"providers": [
+"Telnyx Ireland Ltd."
+],
+"sender_ids": [
+"Bleno",
+"bleno"
+]
+},
 "blickfang": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -9985,6 +10053,15 @@
 ],
 "sender_ids": [
 "BLOCKBLUE"
+]
+},
+"blockglobal": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"BITKEY"
 ]
 },
 "blocksholding": {
@@ -10654,6 +10731,15 @@
 ],
 "sender_ids": [
 "Bowling3251"
+]
+},
+"bozco": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Sellit EU"
 ]
 },
 "bp4bpersonaldienstleistung": {
@@ -12978,6 +13064,15 @@
 "CERBERUS"
 ]
 },
+"cerrion": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Cerrion"
+]
+},
 "certsign": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -14903,6 +14998,15 @@
 "Sezamo"
 ]
 },
+"cowboy": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Cowboy"
+]
+},
 "cpcomboiosdeportugalepe": {
 "first_seen": "2026-11-20",
 "providers": [
@@ -15352,6 +15456,15 @@
 ],
 "sender_ids": [
 "Cynk"
+]
+},
+"cyrrus": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"CYRRUS"
 ]
 },
 "czeczelits": {
@@ -16571,6 +16684,15 @@
 "DER WALTER"
 ]
 },
+"descartesfinance": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Descartes"
+]
+},
 "designhousestockholm": {
 "first_seen": "2026-11-26",
 "providers": [
@@ -16739,6 +16861,15 @@
 ],
 "sender_ids": [
 "DWD"
+]
+},
+"deutschesroteskreuzflugdienst": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DRK-FD"
 ]
 },
 "deutschesroteskreuzlandesverbandberlinerroteskreuzev": {
@@ -17002,6 +17133,15 @@
 "EMCO Derma"
 ]
 },
+"dickson": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DICKSON"
+]
+},
 "diditidentitydiditidentityspainsl": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -17166,6 +17306,15 @@
 "Runsio"
 ]
 },
+"digitalexecution": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Owlixi"
+]
+},
 "digitalfaktorserviceseu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -17209,6 +17358,15 @@
 ],
 "sender_ids": [
 "DSA"
+]
+},
+"digitaltaxfree": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DTF"
 ]
 },
 "digitaltechnologiessocietabenefit": {
@@ -17300,6 +17458,15 @@
 ],
 "sender_ids": [
 "Dimedic"
+]
+},
+"dimitriosfarsedakis": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DINESLATE"
 ]
 },
 "dinapesolutions": {
@@ -17774,6 +17941,15 @@
 ],
 "sender_ids": [
 "Hoernlingen"
+]
+},
+"dominikahlinkova": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"FEE WEDDING"
 ]
 },
 "dominikbolenaeu": {
@@ -23427,6 +23603,15 @@
 "WEEZEL"
 ]
 },
+"fabiocembran": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"BonusLoop"
+]
+},
 "fabrick": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23490,6 +23675,15 @@
 ],
 "sender_ids": [
 "Facket ST"
+]
+},
+"factbird": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Factbird"
 ]
 },
 "faerchfinland": {
@@ -24382,6 +24576,8 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"FS ID",
+"FS Support",
 "Felderer ID"
 ]
 },
@@ -28495,6 +28691,15 @@
 "GLG Service"
 ]
 },
+"globalmedicaltreatment": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"WhatClinic"
+]
+},
 "globalnetworkcommunicationinformationtechnologyforschungentwicklung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -30112,6 +30317,15 @@
 ],
 "sender_ids": [
 "Wehrfritz"
+]
+},
+"habiboo": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Habiboo"
 ]
 },
 "habishopshandelsgesellschaft": {
@@ -32064,6 +32278,15 @@
 "Horbach"
 ]
 },
+"hormart": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"RscMe"
+]
+},
 "hornbachbaumarkt": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -33051,6 +33274,15 @@
 "IBERIA"
 ]
 },
+"iberialneasareasdeespaasaoperadorasociedadunipersonal": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"IBERIA CLUB"
+]
+},
 "ibermutuamcolaboradorasegsocn274": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -33103,6 +33335,15 @@
 ],
 "sender_ids": [
 "Thepla"
+]
+},
+"icbvendin": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"icbvoucher"
 ]
 },
 "icebitconsulting": {
@@ -33725,6 +33966,15 @@
 ],
 "sender_ids": [
 "ImmoStay"
+]
+},
+"immovence": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"NIC"
 ]
 },
 "immovisionproperty": {
@@ -34729,6 +34979,15 @@
 "IABANK"
 ]
 },
+"internationalbritishtheatreschool": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"IBTS"
+]
+},
 "internationalekommissionzumschutzderdonauinternationalcommissionfortheprotectionofthedanuberiveriksdicpdr": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -35707,6 +35966,15 @@
 ],
 "sender_ids": [
 "Volume 5"
+]
+},
+"jelassiapparel": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"GoneByAge"
 ]
 },
 "jenalabs": {
@@ -37621,6 +37889,15 @@
 "KFZ-Ortner"
 ]
 },
+"kgznestbetriebs": {
+"first_seen": "2026-12-08",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"NEST"
+]
+},
 "khadinaturprodukte": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38276,6 +38553,15 @@
 "Luftburg"
 ]
 },
+"kollisiddharthnaidu": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Treuwort"
+]
+},
 "kolmrdensdjurpark": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38583,6 +38869,15 @@
 ],
 "sender_ids": [
 "CleverCards"
+]
+},
+"kraaft": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Kraaft"
 ]
 },
 "kraftmek": {
@@ -39830,6 +40125,15 @@
 "LazerFun"
 ]
 },
+"lbcfrance": {
+"first_seen": "2026-12-08",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"leboncoin"
+]
+},
 "lbeckerhafen": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -40612,9 +40916,11 @@
 "lightsparkpaymentseurope": {
 "first_seen": "2026-11-18",
 "providers": [
-"MASS Response Service GmbH"
+"MASS Response Service GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"Bitrefill",
 "Striga"
 ]
 },
@@ -43035,6 +43341,15 @@
 "MAGILA"
 ]
 },
+"martinjarosz": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Uhlpartment"
+]
+},
 "martinlawyersslp": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43626,6 +43941,15 @@
 "Maedelfein"
 ]
 },
+"meaningfultravel": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"VOLUNTEERWO"
+]
+},
 "mecoit": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43697,6 +44021,15 @@
 ],
 "sender_ids": [
 "Medela AG"
+]
+},
+"medfinity": {
+"first_seen": "2026-12-08",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Medfinity"
 ]
 },
 "medflex": {
@@ -46532,6 +46865,15 @@
 "Sonnleitner"
 ]
 },
+"mxrproductions": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Little-PA"
+]
+},
 "mycampernordicorgno5569084808": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -47889,6 +48231,15 @@
 "NIBC"
 ]
 },
+"nicolasautzen": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Still OK"
+]
+},
 "nidentadoo": {
 "first_seen": "2026-11-21",
 "providers": [
@@ -48699,6 +49050,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"MOSS",
 "Nufin"
 ]
 },
@@ -49405,6 +49757,15 @@
 ],
 "sender_ids": [
 "OLYMP-WERK"
+]
+},
+"omarelashry": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"ISLAMIFY"
 ]
 },
 "omazeuk": {
@@ -50649,6 +51010,16 @@
 "SOS osu cz"
 ]
 },
+"ostrica": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Ostrica",
+"Ostrica OTP"
+]
+},
 "ostseeliebeferienhausvermietung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -51146,6 +51517,15 @@
 ],
 "sender_ids": [
 "VSE"
+]
+},
+"paratytech": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"ParatyTech"
 ]
 },
 "parcandi": {
@@ -52750,6 +53130,15 @@
 ],
 "sender_ids": [
 "Pioneer"
+]
+},
+"pionira": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Pionira"
 ]
 },
 "pipibox": {
@@ -54672,6 +55061,15 @@
 "PROEBIZ"
 ]
 },
+"proeventcyclingsportsradhausrankweil": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"RadHaus"
+]
+},
 "profilinstitutfrstoffwechselforschung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -55499,6 +55897,15 @@
 ],
 "sender_ids": [
 "Radlfuerst"
+]
+},
+"radservice": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"RaduService"
 ]
 },
 "radshopobersberger": {
@@ -57561,6 +57968,15 @@
 "Wondraschek"
 ]
 },
+"reimairprimusgeneralagenturteamtirol": {
+"first_seen": "2026-12-08",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Team Tirol"
+]
+},
 "reinhardrohringer": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -57650,6 +58066,15 @@
 ],
 "sender_ids": [
 "ReissHeurig"
+]
+},
+"reitplan": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"ReitPlan"
 ]
 },
 "rejsekortrejseplan": {
@@ -58008,6 +58433,15 @@
 "sender_ids": [
 "RetarusNOTE",
 "RetarusTKN"
+]
+},
+"retraitespopulaires": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"RetPop"
 ]
 },
 "retreatpartnerprobstbauersachsbauergbr": {
@@ -58646,6 +59080,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"HSEGUARD",
 "ISKRA"
 ]
 },
@@ -59099,6 +59534,15 @@
 ],
 "sender_ids": [
 "RSG-UNIQA"
+]
+},
+"rsoperations": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Zaungunstig"
 ]
 },
 "rtcnowstreamingservices": {
@@ -59673,6 +60117,15 @@
 "Saltcreek"
 ]
 },
+"saltosystemssl": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SALTO"
+]
+},
 "salusalphafinancialservices": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -59731,10 +60184,12 @@
 "salzburgfrenergieverkehrtelekommunikation": {
 "first_seen": "2026-11-18",
 "providers": [
-"T-Mobile Austria GmbH"
+"T-Mobile Austria GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
 "CableLink",
+"Salzburg AG",
 "Salzburg-AG",
 "SalzburgAG"
 ]
@@ -61762,6 +62217,15 @@
 "HCHK Alerts"
 ]
 },
+"siberianheathinternational": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SIBWELLNESS"
+]
+},
 "sibillasolutions": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62454,9 +62918,11 @@
 "skistar": {
 "first_seen": "2026-11-18",
 "providers": [
-"LINK Mobility Austria GmbH"
+"LINK Mobility Austria GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"EQPE",
 "SkiStar"
 ]
 },
@@ -63332,6 +63798,15 @@
 "Phonak"
 ]
 },
+"sonovaconsumerhearing": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SENNHEISER"
+]
+},
 "sophienklinik": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -64112,6 +64587,15 @@
 ],
 "sender_ids": [
 "Spiral"
+]
+},
+"spires": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SpiresTutor"
 ]
 },
 "spitalmnnedorf": {
@@ -65852,6 +66336,15 @@
 "StoHelpdesk"
 ]
 },
+"stokke": {
+"first_seen": "2026-12-08",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"Stokke AS"
+]
+},
 "stomatologijaiestetikadoo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -67223,6 +67716,15 @@
 "TarifCheck"
 ]
 },
+"tarifeat": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"tarife-AT"
+]
+},
 "tassohaustierzentralregisterfrdiebundesrepublikdeutschlandev": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -67777,6 +68279,15 @@
 "TeleTronic"
 ]
 },
+"telfeed": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Telfeed"
+]
+},
 "telfytelecomslu": {
 "first_seen": "2026-12-04",
 "providers": [
@@ -68322,6 +68833,15 @@
 "Sports Edit"
 ]
 },
+"theurlholding": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"THEURL"
+]
+},
 "thevintagelist": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -68393,6 +68913,15 @@
 ],
 "sender_ids": [
 "ANTLITZ MKG"
+]
+},
+"thomaswegscheider": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Physiomatik"
 ]
 },
 "thrivebrands": {
@@ -69634,6 +70163,15 @@
 "Salonized"
 ]
 },
+"treecycle": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"TREECYCLE"
+]
+},
 "treedentvaradindoo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -70152,7 +70690,9 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"TKTraumKue",
 "Tunymedia",
+"traumkueche",
 "tunymedia"
 ]
 },
@@ -70372,6 +70912,15 @@
 ],
 "sender_ids": [
 "EUROVAISTIN"
+]
+},
+"uabgavaga": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"PhotoPandor"
 ]
 },
 "uabjulianusinkaso": {
@@ -75319,6 +75868,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"Pflegehilfe",
 "VerbundPH"
 ]
 },
@@ -76008,6 +76558,15 @@
 "WA-FKB-Bank"
 ]
 },
+"waldron": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SammelVerf"
+]
+},
 "waldschenkeamsternsteineu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -76344,6 +76903,15 @@
 "Webfleet"
 ]
 },
+"webflexeu": {
+"first_seen": "2026-12-08",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"WebFlex"
+]
+},
 "webgo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -76579,6 +77147,15 @@
 ],
 "sender_ids": [
 "Welldium"
+]
+},
+"wellgesundheit": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Well"
 ]
 },
 "wemolowemolozweitniederlassungsalzburg": {
@@ -76920,6 +77497,15 @@
 ],
 "sender_ids": [
 "Wieland"
+]
+},
+"wieldydigital": {
+"first_seen": "2026-12-08",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"WIELDY"
 ]
 },
 "wienenergie": {
@@ -79185,8 +79771,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-07",
-"last_run": "2026-12-07T17:17:35+00:00",
+"last_post_date": "2026-12-08",
+"last_run": "2026-12-08T06:31:58+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
