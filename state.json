@@ -5410,6 +5410,24 @@
 "Auto ESA"
 ]
 },
+"autofficinaautronicadiguzzopierluigics": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"AUTRONICA"
+]
+},
+"autofficinasvea": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"OFF SVEA"
+]
+},
 "autofrey": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -8020,6 +8038,15 @@
 ],
 "sender_ids": [
 "GENODEF00P0"
+]
+},
+"bccforbundetsfellestjenester": {
+"first_seen": "2026-12-09",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"BCC AUTH"
 ]
 },
 "bccvita": {
@@ -10722,6 +10749,16 @@
 ],
 "sender_ids": [
 "BDirect"
+]
+},
+"boursorama": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"BoursoBank",
+"Boursorama"
 ]
 },
 "bowlingcenterpurgstallbuchinger": {
@@ -15092,6 +15129,15 @@
 "CrediaBank",
 "CrediaPRL",
 "PancretaBnk"
+]
+},
+"creditagricole": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"CRCAM"
 ]
 },
 "creditagricoleconsumerfinancespainefcsau": {
@@ -29511,6 +29557,15 @@
 "Eichenheim"
 ]
 },
+"grandvision": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"GRANDOPTIC"
+]
+},
 "granitholding": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -29816,6 +29871,15 @@
 ],
 "sender_ids": [
 "GROUPAMA"
+]
+},
+"groupelucienbarriere": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Gr Lucien B"
 ]
 },
 "groupemutuelservices": {
@@ -39583,6 +39647,15 @@
 "TheFork"
 ]
 },
+"lafrancedunordausud": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"MAEVA"
+]
+},
 "lafranceinsoumise": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -40397,6 +40470,15 @@
 ],
 "sender_ids": [
 "LEMONBEAT"
+]
+},
+"lemonflowtechnologies": {
+"first_seen": "2026-12-09",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"ABB E mob"
 ]
 },
 "lemonswan": {
@@ -46013,6 +46095,16 @@
 "Finodo"
 ]
 },
+"monext": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Monext1",
+"Monext2"
+]
+},
 "monsieurvlo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -48532,6 +48624,17 @@
 ],
 "sender_ids": [
 "Noona"
+]
+},
+"norautointernational": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Norauto",
+"Norauto Fra",
+"Norauto Pro"
 ]
 },
 "nordeabankabp": {
@@ -52212,6 +52315,15 @@
 ],
 "sender_ids": [
 "Pen Store"
+]
+},
+"penta": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"TraghettiP"
 ]
 },
 "pentabank": {
@@ -66816,6 +66928,15 @@
 "SUPERPROF"
 ]
 },
+"supersmashing": {
+"first_seen": "2026-12-09",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"JoinBlink"
+]
+},
 "suracegruppo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -78756,6 +78877,16 @@
 "Xplora"
 ]
 },
+"xpollens": {
+"first_seen": "2026-12-09",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"S-MONEY1",
+"S-MONEY5"
+]
+},
 "xryma": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79771,8 +79902,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-08",
-"last_run": "2026-12-08T16:54:56+00:00",
+"last_post_date": "2026-12-09",
+"last_run": "2026-12-09T06:31:52+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
