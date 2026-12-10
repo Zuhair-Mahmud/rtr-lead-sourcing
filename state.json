@@ -1990,6 +1990,15 @@
 "AlanPaine"
 ]
 },
+"albajetcharter": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"AlbaJet"
+]
+},
 "albatrostravel": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -2223,6 +2232,15 @@
 "sender_ids": [
 "Alior Bank",
 "AliorBank"
+]
+},
+"alizentinternationalsa": {
+"first_seen": "2026-12-10",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"ALIZENT"
 ]
 },
 "alko": {
@@ -2706,6 +2724,15 @@
 ],
 "sender_ids": [
 "ALPSTOUR"
+]
+},
+"alrijnezorggroep": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Alrijne"
 ]
 },
 "alsydbank": {
@@ -3359,6 +3386,15 @@
 "KinskySMS"
 ]
 },
+"andreaskotzbeckkotzbecksshoesnfeet": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Kotzbeck"
+]
+},
 "andreasneumller": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -3375,6 +3411,15 @@
 ],
 "sender_ids": [
 "REINDL"
+]
+},
+"andreasschmidorthopdieschuhmacher": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Schmid"
 ]
 },
 "andreasshanti": {
@@ -10494,6 +10539,15 @@
 "Bolt Food"
 ]
 },
+"bolttechdigitalinsuranceagencyeu": {
+"first_seen": "2026-12-10",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"Bolttech"
+]
+},
 "bolttechnologyo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11000,6 +11054,15 @@
 "volagratis"
 ]
 },
+"brbelrudres": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Rudres"
+]
+},
 "brdgroupesocietegenerale": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11447,6 +11510,16 @@
 "BTMicColect"
 ]
 },
+"buchananpartner": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BUCHANAN",
+"Buchanan"
+]
+},
 "buchhandlungdiekmann": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11563,6 +11636,15 @@
 ],
 "sender_ids": [
 "BULLInvest"
+]
+},
+"bundesamtfrsozialesbehindertenwesensozialministeriumservice": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"BASB"
 ]
 },
 "bundesanstaltfrstatistiksterreich": {
@@ -15607,6 +15689,15 @@
 "DTeSign"
 ]
 },
+"daldosch": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Daldosch"
+]
+},
 "dalinorasro": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -17267,6 +17358,15 @@
 ],
 "sender_ids": [
 "TASchneider"
+]
+},
+"diess": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Diess"
 ]
 },
 "dietafelsterreichdervereinfrsozialentransfer": {
@@ -19030,6 +19130,15 @@
 "Drive On Ho"
 ]
 },
+"driveshare": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DRIVESHARE"
+]
+},
 "drjaroslavwilson": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -20157,6 +20266,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"D-Trust",
 "signme"
 ]
 },
@@ -23052,6 +23162,15 @@
 "EUI"
 ]
 },
+"europeaninvestmentbankeib": {
+"first_seen": "2026-12-10",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"EIB Group"
+]
+},
 "europischereiseversicherung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23482,6 +23601,15 @@
 "Exness"
 ]
 },
+"exoticaveranstaltungen": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"terraristik"
+]
+},
 "expertumholding": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23739,6 +23867,15 @@
 ],
 "sender_ids": [
 "Faerch"
+]
+},
+"faffrstandfrstgesbr": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Dayflow"
 ]
 },
 "fagsterrfahrzeugbau": {
@@ -26453,6 +26590,15 @@
 "HasewendBSI"
 ]
 },
+"franzlackner": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"LACKNER"
+]
+},
 "franzreischeu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -26460,6 +26606,15 @@
 ],
 "sender_ids": [
 "Jodlbuehel"
+]
+},
+"franzschwarorthopdieschuhtechnik": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Schwar"
 ]
 },
 "franzstadlmanneinzelunternehmer": {
@@ -26843,6 +26998,15 @@
 ],
 "sender_ids": [
 "Fritzmobile"
+]
+},
+"fritzpichler": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"AutoPichler"
 ]
 },
 "frjestadsbollklubb": {
@@ -27370,6 +27534,15 @@
 ],
 "sender_ids": [
 "Rezervace"
+]
+},
+"gassner": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"RestGassner"
 ]
 },
 "gassnergastronomie": {
@@ -28177,6 +28350,15 @@
 "Gierlinger"
 ]
 },
+"gerhardhartjeseu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Hartjes"
+]
+},
 "gerhardhetzl": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -28319,6 +28501,15 @@
 ],
 "sender_ids": [
 "Getfy"
+]
+},
+"getheroes": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Zeliq"
 ]
 },
 "getsafedigital": {
@@ -30447,6 +30638,15 @@
 "hagebau"
 ]
 },
+"haidenthalerorthopdieschuhtechnik": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Haidenthale"
+]
+},
 "hairbeermann": {
 "first_seen": "2026-12-04",
 "providers": [
@@ -30487,6 +30687,15 @@
 ],
 "sender_ids": [
 "Hairmony"
+]
+},
+"hairstylemeseleylamese": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"FriseurMese"
 ]
 },
 "hajus": {
@@ -30887,6 +31096,15 @@
 ],
 "sender_ids": [
 "HdS"
+]
+},
+"hausermartin": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Hauser"
 ]
 },
 "hausleitner": {
@@ -31468,6 +31686,15 @@
 ],
 "sender_ids": [
 "GhBadhaus"
+]
+},
+"herbertpostleu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Postl"
 ]
 },
 "herberttiefenthaler": {
@@ -32968,6 +33195,15 @@
 "Vyzio",
 "Zenlift",
 "Ziavia"
+]
+},
+"hssl": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Hoessl"
 ]
 },
 "hsvhairsystemsvienna": {
@@ -35933,6 +36169,15 @@
 "Jakob"
 ]
 },
+"jakobkarljakobandreasgbr": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"SchauflingH"
+]
+},
 "jamaklerei": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -36479,6 +36724,15 @@
 "GASTROSITE"
 ]
 },
+"johannesmariapilkoorthopdiepilko": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Pilko"
+]
+},
 "johannesresetar": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -36577,6 +36831,15 @@
 ],
 "sender_ids": [
 "Handystore"
+]
+},
+"josefweninger": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Weninger"
 ]
 },
 "josefwitt": {
@@ -38433,6 +38696,15 @@
 "KLM"
 ]
 },
+"kloimstein": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Kloimstein"
+]
+},
 "klopercom": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38560,6 +38832,15 @@
 ],
 "sender_ids": [
 "Knuddels"
+]
+},
+"kochfussgesund": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Fussgesund"
 ]
 },
 "kodaauto": {
@@ -39280,6 +39561,15 @@
 ],
 "sender_ids": [
 "Urbankeller"
+]
+},
+"kummerschuhhausorthopdie": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Kummer"
 ]
 },
 "kummert": {
@@ -40569,6 +40859,15 @@
 ],
 "sender_ids": [
 "LEONYS"
+]
+},
+"leopolddistl": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Leopold D"
 ]
 },
 "leoquantum": {
@@ -42589,6 +42888,15 @@
 "ZahnGesund"
 ]
 },
+"magellanstrategicsolutionsservicesfrance": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Magellan"
+]
+},
 "magfhkarinkasajboutiquekasaj": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -42928,6 +43236,15 @@
 "ELLENSOHN"
 ]
 },
+"manfredjosefrossbck": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Rossboeck"
+]
+},
 "manfredknappe": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43146,6 +43463,15 @@
 ],
 "sender_ids": [
 "PizFavorita"
+]
+},
+"margitgartner": {
+"first_seen": "2026-12-10",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"VitalPro"
 ]
 },
 "mariaseger": {
@@ -43420,7 +43746,17 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"MAGILA"
+"MAGILA",
+"Magila"
+]
+},
+"martinhalbmayerorthopdieschuhtechnik": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Halbmayer"
 ]
 },
 "martinjarosz": {
@@ -43532,6 +43868,15 @@
 "Matchworx"
 ]
 },
+"mathiaspatsch": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Patsch"
+]
+},
 "mathiastempl": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -43622,6 +43967,15 @@
 ],
 "sender_ids": [
 "mediawerk"
+]
+},
+"matthiasjansohnorthopdieschuhtechnikeu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Jansohn"
 ]
 },
 "matuszvadzrt": {
@@ -44555,10 +44909,12 @@
 "meisterschuhunterwurzacher": {
 "first_seen": "2026-11-18",
 "providers": [
+"LINK Mobility Austria GmbH",
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"Meistersch"
+"Meistersch",
+"Unterwurzac"
 ]
 },
 "meisterwork": {
@@ -44960,6 +45316,15 @@
 ],
 "sender_ids": [
 "Haider_Mich"
+]
+},
+"michaelajennerklein": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"JennerKlein"
 ]
 },
 "michaelascherhairbeauty": {
@@ -45529,6 +45894,15 @@
 "MKG Altona"
 ]
 },
+"mkklavierarteu": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"KlavierArt"
+]
+},
 "mkleiner": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -45632,6 +46006,15 @@
 "sender_ids": [
 "MuellerFK",
 "MuellerRKW"
+]
+},
+"mllnerorthopdieschuhtechnik": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Muellner"
 ]
 },
 "mlpbanking": {
@@ -46866,6 +47249,15 @@
 "Musixmatch"
 ]
 },
+"musotecdrdanielkrawietz": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MusoTec"
+]
+},
 "mussodistribution": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -47520,6 +47912,15 @@
 ],
 "sender_ids": [
 "Nearcut"
+]
+},
+"nearcutvertriebs": {
+"first_seen": "2026-12-10",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"Dayful"
 ]
 },
 "neckermannatneckermannversand": {
@@ -49744,6 +50145,15 @@
 "ojaat"
 ]
 },
+"ojeuropebusinesscorporationsl": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"EXLANTIX"
+]
+},
 "okabgermany": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -50412,6 +50822,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"CYCLY",
 "HOSTFACTORY"
 ]
 },
@@ -50987,6 +51398,42 @@
 "ORLEN"
 ]
 },
+"orthoedelsbrunner": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Edelsbrunne"
+]
+},
+"orthopberger": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Berger"
+]
+},
+"orthopdiemassschuhmachermeisterthomasdunzinger": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Dunzinger"
+]
+},
+"orthopdienumayreu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Naeumayr"
+]
+},
 "orthopdiepammer": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -50994,6 +51441,42 @@
 ],
 "sender_ids": [
 "OrthoPammer"
+]
+},
+"orthopdieschreiner": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Schreiner"
+]
+},
+"orthopdieschuhmacherandreasvollmann": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Vollmann"
+]
+},
+"orthopdieschuhmachergrill": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Grill"
+]
+},
+"orthopdieschuhmacherwerkstattmsnajdreu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Snajdr"
 ]
 },
 "orthopdieschuhtechnikausserlechner": {
@@ -51005,6 +51488,141 @@
 "Ausserlechn"
 ]
 },
+"orthopdieschuhtechnikbeatehubereu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Huber"
+]
+},
+"orthopdieschuhtechnikfhrlingereu": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Fuehrlinger"
+]
+},
+"orthopdieschuhtechnikgotastic": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Gotastic"
+]
+},
+"orthopdieschuhtechnikhller": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Hoeller"
+]
+},
+"orthopdieschuhtechnikhorngacher": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Horngacher"
+]
+},
+"orthopdieschuhtechnikhorstzaihsenberger": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Zaihsenberg"
+]
+},
+"orthopdieschuhtechnikruech": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Ruech"
+]
+},
+"orthopdieschuhtechnikstark": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Stark"
+]
+},
+"orthopdieschuhtechnikthomashaberl": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Haberl"
+]
+},
+"orthopdieschuhtechnikunterlercher": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Unterlerche"
+]
+},
+"orthopdiesperl": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"SPERL"
+]
+},
+"orthopdiestefanfries": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Fries"
+]
+},
+"orthopdietechnikchristiandiebald": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Diebald"
+]
+},
+"orthopdietechnikhofer": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Hofer"
+]
+},
+"orthopdiewildinghans": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Wilding"
+]
+},
 "orthopdiezentrumstriedefahelmutgrters": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -51012,6 +51630,33 @@
 ],
 "sender_ids": [
 "Striede"
+]
+},
+"orthopdischuhtechnikwolfgangwedl": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Wedl"
+]
+},
+"orthoschuh": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Ortho-Schuh"
+]
+},
+"orthostep": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Orthostep"
 ]
 },
 "orthozentrumspinejoint": {
@@ -52245,6 +52890,15 @@
 "Pedal Pir"
 ]
 },
+"peinsipp": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Peinsipp"
+]
+},
 "pelastakaalapsetry": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -52622,6 +53276,15 @@
 ],
 "sender_ids": [
 "Peterbus"
+]
+},
+"peterdurst": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Durst"
 ]
 },
 "peterkasbergerbaustoff": {
@@ -53125,6 +53788,15 @@
 "HANDYWELT"
 ]
 },
+"piedisani": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"piedi sani"
+]
+},
 "pier4": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -53224,6 +53896,15 @@
 ],
 "sender_ids": [
 "PinkJobs"
+]
+},
+"pinkweb": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"PinkWeb"
 ]
 },
 "pinpoll": {
@@ -54586,6 +55267,18 @@
 ],
 "sender_ids": [
 "Powerwork"
+]
+},
+"powszechnakasaoszczednoscibankpolskispolkaakcyjna": {
+"first_seen": "2026-12-10",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"Inteligo",
+"PKO BH",
+"PKO BP",
+"PKO BP BM"
 ]
 },
 "praecom": {
@@ -57753,6 +58446,15 @@
 "KickRauma"
 ]
 },
+"rauschersportorthopdieschuhtechnik": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Rauscher"
+]
+},
 "rauvaservicesunipessoallda": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -59088,6 +59790,15 @@
 "ReloadNow"
 ]
 },
+"rmbmarketing": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BM Karriere"
+]
+},
 "rmcservice": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -59461,6 +60172,15 @@
 ],
 "sender_ids": [
 "Rosen Apoth"
+]
+},
+"rosenbergerschuh": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Rosenberger"
 ]
 },
 "rosenwindapotheke": {
@@ -60360,6 +61080,15 @@
 "Sampension"
 ]
 },
+"samplen": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SampleNCo"
+]
+},
 "samson": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -60555,6 +61284,15 @@
 ],
 "sender_ids": [
 "Francobollo"
+]
+},
+"sarebacomputersoftwareeu": {
+"first_seen": "2026-12-10",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"SAREBA"
 ]
 },
 "sargentdisc": {
@@ -61084,6 +61822,15 @@
 "Cargobull"
 ]
 },
+"schnegger": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Schoenegger"
+]
+},
 "schneiderautomobil": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -61168,6 +61915,24 @@
 "Schufa"
 ]
 },
+"schuheorthopdiewalter": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Walter"
+]
+},
+"schuhhausscheinecker": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Scheinecker"
+]
+},
 "schuhhausschermereu": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -61175,6 +61940,15 @@
 ],
 "sender_ids": [
 "SCHERMER"
+]
+},
+"schuhorthopdieschneebauer": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Schneebauer"
 ]
 },
 "schullinuhrenimlooshaus": {
@@ -62566,6 +63340,15 @@
 "RestaurantS"
 ]
 },
+"silkemaizen": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Maizen"
+]
+},
 "silverbeteood": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62953,6 +63736,15 @@
 ],
 "sender_ids": [
 "Skatturinn"
+]
+},
+"skergethskergethorthopdie": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Skergeth"
 ]
 },
 "skeydrone": {
@@ -67151,6 +67943,15 @@
 "SW Holding"
 ]
 },
+"swibeco": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Swibeco"
+]
+},
 "swicakrankenversicherung": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -68026,6 +68827,15 @@
 ],
 "sender_ids": [
 "Tchibo"
+]
+},
+"tchy": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Tuechy"
 ]
 },
 "tcziraatbankasisofiabranch": {
@@ -72363,6 +73173,15 @@
 "VALUEAG"
 ]
 },
+"valuedimensionsmanagementservices": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"KitaWeb"
+]
+},
 "vamedmanagementservice": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -73245,10 +74064,12 @@
 "vhbveterinariahealthbetriebs": {
 "first_seen": "2026-11-18",
 "providers": [
-"LINK Mobility Austria GmbH"
+"LINK Mobility Austria GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
 "Kreb-Gressl",
+"TA strebers",
 "TK Mauer",
 "TVZscheibbs"
 ]
@@ -76823,6 +77644,15 @@
 "Saegeweber"
 ]
 },
+"walterwist": {
+"first_seen": "2026-12-10",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Wist"
+]
+},
 "wanderdoll": {
 "first_seen": "2026-11-26",
 "providers": [
@@ -77098,6 +77928,15 @@
 "WEBOFFICE"
 ]
 },
+"websupportsro": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Websupport"
+]
+},
 "webtemp": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -77277,6 +78116,15 @@
 ],
 "sender_ids": [
 "Well"
+]
+},
+"weloveholidayseurope": {
+"first_seen": "2026-12-10",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"WELOVEDAYS"
 ]
 },
 "wemolowemolozweitniederlassungsalzburg": {
@@ -79104,6 +79952,15 @@
 "YESiAM"
 ]
 },
+"yibianyixiegmbh": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Ebenezer"
+]
+},
 "yildizoxyd": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79541,6 +80398,15 @@
 "Zen Diamond"
 ]
 },
+"zenoriinnovations": {
+"first_seen": "2026-12-10",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Zenori"
+]
+},
 "zento": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79865,6 +80731,15 @@
 "zumOXN"
 ]
 },
+"zumtobellighting": {
+"first_seen": "2026-12-10",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Keyture"
+]
+},
 "zweiradbreinlinger": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79902,8 +80777,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-09",
-"last_run": "2026-12-09T19:08:25+00:00",
+"last_post_date": "2026-12-10",
+"last_run": "2026-12-10T06:31:52+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
