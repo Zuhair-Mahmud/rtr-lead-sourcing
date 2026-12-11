@@ -86,6 +86,18 @@
 "JOB TIME"
 ]
 },
+"2begroup": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"LOCATIONSKI",
+"NOLEGGIOSCI",
+"SKIRENTAL",
+"SKIVERLEIH"
+]
+},
 "2bmsoftware": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -5755,6 +5767,15 @@
 "GriessnerAH"
 ]
 },
+"autohaushaberhauer": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Haberhauer"
+]
+},
 "autohaushaunholter": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -6081,7 +6102,9 @@
 ],
 "sender_ids": [
 "AH Pruckner",
-"AH-PRUCKNER"
+"AH-PRUCKNER",
+"Pruckner-SB",
+"Pruckner-WB"
 ]
 },
 "autohauspugl": {
@@ -8894,7 +8917,8 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
-"BG RCI"
+"BG RCI",
+"BGRCI"
 ]
 },
 "besharpkommunikationsmarketing": {
@@ -10246,6 +10270,15 @@
 "Bluefin EU"
 ]
 },
+"bluefintrading": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Bluefin SUP"
+]
+},
 "bluegroundaustria": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11499,6 +11532,15 @@
 ],
 "sender_ids": [
 "btelligent"
+]
+},
+"btikitreningdoo": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"MDshilajit"
 ]
 },
 "btmicrofinantareifnsa": {
@@ -13332,6 +13374,15 @@
 "ChatSuite"
 ]
 },
+"chatziefstratiouevangelia": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Lexigram"
+]
+},
 "check24": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -13699,6 +13750,15 @@
 ],
 "sender_ids": [
 "CIB BANK"
+]
+},
+"cicinailsdoo": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"CiciNails"
 ]
 },
 "cidehcenergiasau": {
@@ -14281,6 +14341,15 @@
 ],
 "sender_ids": [
 "Cluby"
+]
+},
+"cmacarinthischemusikakademiegfmarionrothschopfherzog": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"CMAOssiach"
 ]
 },
 "cmaramunicipaldelisboa": {
@@ -16278,6 +16347,15 @@
 "DDr Mika"
 ]
 },
+"ddrmichaeloberhofer": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ZA Oetztal"
+]
+},
 "ddrthomasfelkai": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -16641,6 +16719,15 @@
 ],
 "sender_ids": [
 "dr Mimica"
+]
+},
+"dentalmonitoring": {
+"first_seen": "2026-12-11",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"DENTALM"
 ]
 },
 "dentalpassionzahnarztpraxisdreleonoralegradi": {
@@ -17431,6 +17518,15 @@
 ],
 "sender_ids": [
 "Demichiel"
+]
+},
+"digistore24": {
+"first_seen": "2026-12-11",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Digistore24"
 ]
 },
 "digitalassetsdoo": {
@@ -19040,6 +19136,15 @@
 "Dr Hansi"
 ]
 },
+"drhatzkyreutte": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"DrHatzky"
+]
+},
 "drhauerdrglaserdrfehrfachrztefrinneremedizin": {
 "first_seen": "2026-11-19",
 "providers": [
@@ -19949,7 +20054,8 @@
 ],
 "sender_ids": [
 "Dr  Kraus",
-"Dr Kraus"
+"Dr Kraus",
+"Dres Kraus"
 ]
 },
 "drsabineurbanits": {
@@ -21641,7 +21747,8 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
-"ElevateYou"
+"ElevateYou",
+"eluROOMS"
 ]
 },
 "elevel": {
@@ -25678,6 +25785,15 @@
 "California"
 ]
 },
+"fitnessnation": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"UnitedPass"
+]
+},
 "fitnessrox": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -26407,6 +26523,15 @@
 ],
 "sender_ids": [
 "FourLead"
+]
+},
+"fourpanels": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"FourPanels"
 ]
 },
 "fovaassocis": {
@@ -28440,6 +28565,15 @@
 "GESTAIGUA"
 ]
 },
+"gestores1800sau": {
+"first_seen": "2026-12-11",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Gesco"
+]
+},
 "gesundheitszentrumammaximiliansplatz": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -29108,6 +29242,15 @@
 ],
 "sender_ids": [
 "APART-HOTEL"
+]
+},
+"gobiksportwearsl": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Gobik"
 ]
 },
 "gocertify": {
@@ -35222,6 +35365,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"ComUnified",
 "IDMSMS"
 ]
 },
@@ -36302,6 +36446,15 @@
 ],
 "sender_ids": [
 "JENzahn"
+]
+},
+"jeronimomartinspolskasa": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Biedronka"
 ]
 },
 "jeronimomartinspolskaspolkaakcyjna": {
@@ -38222,6 +38375,7 @@
 "LINK Mobility Austria GmbH"
 ],
 "sender_ids": [
+"KINDER NEST",
 "NEST"
 ]
 },
@@ -41573,10 +41727,16 @@
 "littlecigogne": {
 "first_seen": "2026-11-18",
 "providers": [
+"A1 Telekom Austria Aktiengesellschaft",
 "Belgacom International Carrier Services S.A."
 ],
 "sender_ids": [
-"LCigogneBox"
+"LC Paiement",
+"LCigogne",
+"LCigogneBox",
+"PL Paiement",
+"Plumaia",
+"PlumaiaBox"
 ]
 },
 "littlelies": {
@@ -42449,6 +42609,15 @@
 ],
 "sender_ids": [
 "Lunar"
+]
+},
+"lunatrading": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Luna"
 ]
 },
 "lunchgate": {
@@ -44545,6 +44714,15 @@
 "Mediaprint"
 ]
 },
+"mediastream": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Safebet"
+]
+},
 "mediatelinformationsdienstleistungsges": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -45847,6 +46025,15 @@
 ],
 "sender_ids": [
 "MITTERMAYR"
+]
+},
+"mittlercommerce": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"warpedsense"
 ]
 },
 "miyon": {
@@ -48013,6 +48200,15 @@
 "neoIT"
 ]
 },
+"neonfashion": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"NEON"
+]
+},
 "neonswitzerland": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -48754,12 +48950,14 @@
 "niedersterreichischeversicherung": {
 "first_seen": "2026-11-18",
 "providers": [
-"A1 Telekom Austria Aktiengesellschaft"
+"A1 Telekom Austria Aktiengesellschaft",
+"T-Mobile Austria GmbH"
 ],
 "sender_ids": [
 "Meine NV",
 "NV AT",
-"NV-Feedback"
+"NV-Feedback",
+"NV-SERVICE"
 ]
 },
 "nielshofmann": {
@@ -50326,6 +50524,15 @@
 ],
 "sender_ids": [
 "OmenaHotels"
+]
+},
+"omhucph": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"OMHU"
 ]
 },
 "omnggroupholding": {
@@ -53432,6 +53639,15 @@
 "Pflegegr"
 ]
 },
+"pflegehelfer24": {
+"first_seen": "2026-12-11",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"PH24-Info"
+]
+},
 "pflegekraftconsulting": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -53996,6 +54212,15 @@
 "sender_ids": [
 "EVE",
 "EVEMonitor"
+]
+},
+"pjlogistik": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"PJ Logistik"
 ]
 },
 "pjminvestmentakademie": {
@@ -55072,6 +55297,7 @@
 "MASS Response Service GmbH"
 ],
 "sender_ids": [
+"CARLOG",
 "Caradvisor",
 "PIA BGLD",
 "PIA Hallein",
@@ -55279,6 +55505,15 @@
 "PKO BH",
 "PKO BP",
 "PKO BP BM"
+]
+},
+"ppassetmanagement": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"HAACKDAILY"
 ]
 },
 "praecom": {
@@ -60083,6 +60318,15 @@
 "MILTO"
 ]
 },
+"rollingsquare": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"RSquare"
+]
+},
 "romanadragovits": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -61358,6 +61602,15 @@
 "SAVA"
 ]
 },
+"savantini": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Kegel8"
+]
+},
 "savespace": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -61765,6 +62018,15 @@
 ],
 "sender_ids": [
 "SchlWartegg"
+]
+},
+"schlosswartholzchristianblazekeu": {
+"first_seen": "2026-12-11",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"Wartholz"
 ]
 },
 "schmaranzerversicherungsmaklerversicherungstreuhnder": {
@@ -66441,6 +66703,15 @@
 "sf doppler"
 ]
 },
+"startupfahrschuleklblinger": {
+"first_seen": "2026-12-11",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"koelblinger"
+]
+},
 "startupfahrschuleschnbrunninhjosefbroz": {
 "first_seen": "2026-12-04",
 "providers": [
@@ -66745,6 +67016,7 @@
 ],
 "sender_ids": [
 "APOVERLAG",
+"Apo AVS",
 "Apo Info"
 ]
 },
@@ -67718,6 +67990,15 @@
 ],
 "sender_ids": [
 "SUPERPROF"
+]
+},
+"superscribeo": {
+"first_seen": "2026-12-11",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Superscribe"
 ]
 },
 "supersmashing": {
@@ -69366,6 +69647,15 @@
 "Tenzee"
 ]
 },
+"teo2kdesign": {
+"first_seen": "2026-12-11",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"FarmMarkt"
+]
+},
 "teqo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -70514,6 +70804,15 @@
 "ToolTime"
 ]
 },
+"toonzshop": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Toonzshop"
+]
+},
 "topbodyfitnesscenter": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -71211,6 +71510,15 @@
 "32 Zdrava"
 ]
 },
+"trigonalefestivalbetriebsgmbh": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"trigonale"
+]
+},
 "trikkobrandsl": {
 "first_seen": "2026-11-26",
 "providers": [
@@ -71254,6 +71562,15 @@
 ],
 "sender_ids": [
 "TriodosBank"
+]
+},
+"trionicsverige": {
+"first_seen": "2026-12-11",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Trionic"
 ]
 },
 "trippuseventsolutions": {
@@ -71816,6 +72133,15 @@
 ],
 "sender_ids": [
 "OetztalApo"
+]
+},
+"u4centerdiskothekbetriebs": {
+"first_seen": "2026-12-11",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"U4 Disco"
 ]
 },
 "uabbigstone": {
@@ -78124,7 +78450,10 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
-"WELOVEDAYS"
+"LOVEHOLIDAY",
+"WELOVEDAYS",
+"WELOVESMS",
+"WELOVE_DAYS"
 ]
 },
 "wemolowemolozweitniederlassungsalzburg": {
@@ -79142,9 +79471,12 @@
 "wolterskluwertechnology": {
 "first_seen": "2026-11-18",
 "providers": [
-"A1 Telekom Austria Aktiengesellschaft"
+"A1 Telekom Austria Aktiengesellschaft",
+"MASS Response Service GmbH"
 ],
 "sender_ids": [
+"WKL",
+"WKL MFA",
 "WKMFA"
 ]
 },
@@ -79837,6 +80169,7 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
+"LesninaXXXL",
 "XXXLesnina"
 ]
 },
@@ -80261,6 +80594,15 @@
 "Dream AI"
 ]
 },
+"zantorelsl": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"RFModWatche"
+]
+},
 "zaver": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -80387,6 +80729,16 @@
 ],
 "sender_ids": [
 "ZELOS-DC"
+]
+},
+"zenchef": {
+"first_seen": "2026-12-11",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Cover",
+"Zenchef"
 ]
 },
 "zendiamond": {
@@ -80777,8 +81129,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-10",
-"last_run": "2026-12-10T21:02:18+00:00",
+"last_post_date": "2026-12-11",
+"last_run": "2026-12-11T06:31:59+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
