@@ -10705,7 +10705,8 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
-"booked4us"
+"booked4us",
+"termindrkt"
 ]
 },
 "bookinbeautiful": {
@@ -15151,6 +15152,15 @@
 "CornishTea"
 ]
 },
+"corumassetmanagementaustriabranch": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"CORUM"
+]
+},
 "cosatto": {
 "first_seen": "2026-11-26",
 "providers": [
@@ -17334,6 +17344,24 @@
 "imaging"
 ]
 },
+"diagnostikumdeutschlandsberg": {
+"first_seen": "2026-12-15",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"DIAG DLBG"
+]
+},
+"diagnostikumgraz": {
+"first_seen": "2026-12-15",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"DIAG GRAZ"
+]
+},
 "diagnostikzentrumgrazfrctmrt": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -17940,6 +17968,15 @@
 ],
 "sender_ids": [
 "diventa"
+]
+},
+"dizeseinnsbruck": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DIBK IT"
 ]
 },
 "dkmdarlehnskassemnster": {
@@ -19377,6 +19414,15 @@
 ],
 "sender_ids": [
 "DrMinichKFO"
+]
+},
+"drjulianrenoldnerdocjulian": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"DocJulian"
 ]
 },
 "drkkreisverbandmarburggiessenev": {
@@ -22061,7 +22107,8 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
-"Genkom"
+"Genkom",
+"GenomSeq"
 ]
 },
 "emersonelectric": {
@@ -31952,6 +31999,15 @@
 "Herburger"
 ]
 },
+"hermannhuberautohaus": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"VW Huber"
+]
+},
 "hermanntschabrun": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -33691,6 +33747,15 @@
 ],
 "sender_ids": [
 "HYPO-ALPE"
+]
+},
+"hypobankburgenland": {
+"first_seen": "2026-12-15",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Bank Bgld"
 ]
 },
 "hyponamru": {
@@ -38372,6 +38437,15 @@
 "Reviermeist"
 ]
 },
+"kevinunger": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"RemindWave"
+]
+},
 "keycafeeucooperatiefua": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -41550,6 +41624,7 @@
 ],
 "sender_ids": [
 "Bitrefill",
+"Bitwala",
 "Striga"
 ]
 },
@@ -45545,6 +45620,15 @@
 "MEYSA"
 ]
 },
+"mf78venture": {
+"first_seen": "2026-12-15",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"CoachedPT"
+]
+},
 "mfgehealthsolutions": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -47865,6 +47949,15 @@
 ],
 "sender_ids": [
 "NU Denmark"
+]
+},
+"n1beautyeu": {
+"first_seen": "2026-12-15",
+"providers": [
+"Telnyx Ireland Ltd."
+],
+"sender_ids": [
+"n1booking"
 ]
 },
 "nablecloud": {
@@ -56460,6 +56553,15 @@
 "Prosperity"
 ]
 },
+"proteomis": {
+"first_seen": "2026-12-15",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Proteomis"
+]
+},
 "proton": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -64550,6 +64652,15 @@
 ],
 "sender_ids": [
 "Smarty"
+]
+},
+"smatrics": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"SMATRICS"
 ]
 },
 "smebankuab": {
@@ -74616,6 +74727,7 @@
 ],
 "sender_ids": [
 "Kreb-Gressl",
+"TA SK",
 "TA strebers",
 "TK Mauer",
 "TVZscheibbs"
@@ -75065,6 +75177,7 @@
 "Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"SYNconnect",
 "vireq"
 ]
 },
@@ -75167,6 +75280,15 @@
 ],
 "sender_ids": [
 "VISSIO"
+]
+},
+"vissrl": {
+"first_seen": "2026-12-15",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"myMarina"
 ]
 },
 "vistavision": {
@@ -81359,8 +81481,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-14",
-"last_run": "2026-12-14T22:58:17+00:00",
+"last_post_date": "2026-12-15",
+"last_run": "2026-12-15T06:32:07+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
