@@ -5237,6 +5237,15 @@
 "AugenarztAG"
 ]
 },
+"augenarztdrthomaspfleger": {
+"first_seen": "2026-12-16",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"DrPfleger"
+]
+},
 "augenarztpraxisdrmedrolfabraham": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -5792,6 +5801,15 @@
 ],
 "sender_ids": [
 "Haberhauer"
+]
+},
+"autohausharmtodt": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Harmtodt"
 ]
 },
 "autohaushaunholter": {
@@ -9479,6 +9497,15 @@
 "Bike Stainz"
 ]
 },
+"bikestyle": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"Bikepalast"
+]
+},
 "bikethelake": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -10971,6 +10998,15 @@
 "Brahmaki"
 ]
 },
+"brainloop": {
+"first_seen": "2026-12-16",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Brainloop"
+]
+},
 "brainmarket": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11277,6 +11313,15 @@
 ],
 "sender_ids": [
 "SHV"
+]
+},
+"brion": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"KEYONO"
 ]
 },
 "brisaautoestradasdeportugalsa": {
@@ -12052,6 +12097,15 @@
 ],
 "sender_ids": [
 "ByteCookie"
+]
+},
+"byteintenteu": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"Scheinbar"
 ]
 },
 "bytorp": {
@@ -13281,6 +13335,15 @@
 "certSIGN"
 ]
 },
+"cerule": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Cerule"
+]
+},
 "cestovnkancelriadaka": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -14370,6 +14433,15 @@
 ],
 "sender_ids": [
 "Club Neuro"
+]
+},
+"clubnordicpowfn627228w": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"ClubNordic"
 ]
 },
 "cluby": {
@@ -21478,6 +21550,7 @@
 "T-Mobile Austria GmbH"
 ],
 "sender_ids": [
+"EGW",
 "egw at"
 ]
 },
@@ -27019,6 +27092,15 @@
 "W7-Info-Sms"
 ]
 },
+"freiwilligefeuerwehrstpantaleon": {
+"first_seen": "2026-12-16",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"FFPANTALEON"
+]
+},
 "freiwilligefeuerwehrtarsdorf": {
 "first_seen": "2026-11-19",
 "providers": [
@@ -28659,6 +28741,15 @@
 ],
 "sender_ids": [
 "SAND ART"
+]
+},
+"geroldpenz": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"GEROLD-PENZ"
 ]
 },
 "geschmackssache": {
@@ -31587,6 +31678,7 @@
 "T-Mobile Austria GmbH"
 ],
 "sender_ids": [
+"Heimbau",
 "heimbau at"
 ]
 },
@@ -32127,6 +32219,15 @@
 "sender_ids": [
 "Munchy",
 "heyfood"
+]
+},
+"heyjobs": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"HeyJobs"
 ]
 },
 "heytina": {
@@ -32833,6 +32934,15 @@
 ],
 "sender_ids": [
 "Hoplr"
+]
+},
+"hoppineu": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"hoppin"
 ]
 },
 "hoppsharingdbahoppy": {
@@ -40993,6 +41103,15 @@
 "LEEB"
 ]
 },
+"legaltegrity": {
+"first_seen": "2026-12-16",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"WhistleRep"
+]
+},
 "legicidentsystems": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -41136,6 +41255,15 @@
 ],
 "sender_ids": [
 "NOBLEZ"
+]
+},
+"lensrsasu": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Lensr"
 ]
 },
 "lentiamo": {
@@ -44097,6 +44225,15 @@
 "Halbmayer"
 ]
 },
+"martinhsienfeilee": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"ASIANNIGHT"
+]
+},
 "martinjarosz": {
 "first_seen": "2026-12-08",
 "providers": [
@@ -45671,7 +45808,8 @@
 "T-Mobile Austria GmbH"
 ],
 "sender_ids": [
-"Labors at"
+"Labors at",
+"laborsat"
 ]
 },
 "michaelahaider": {
@@ -45989,6 +46127,15 @@
 ],
 "sender_ids": [
 "Mindbook"
+]
+},
+"mindfulmomentum": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"VoxFlow"
 ]
 },
 "minergie": {
@@ -46712,6 +46859,15 @@
 ],
 "sender_ids": [
 "IBridge"
+]
+},
+"mohanadalkarajeh": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"BuchungsDsk"
 ]
 },
 "moia": {
@@ -53601,6 +53757,15 @@
 "Kritzer"
 ]
 },
+"personaliafn681123buidatu83485729": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"PERSONALIA"
+]
+},
 "personalizeprodoo": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -55728,7 +55893,8 @@
 "A1 Telekom Austria Aktiengesellschaft"
 ],
 "sender_ids": [
-"HAACKDAILY"
+"HAACKDAILY",
+"HaackBrief"
 ]
 },
 "praecom": {
@@ -57170,6 +57336,15 @@
 ],
 "sender_ids": [
 "Radlfuerst"
+]
+},
+"radlrebernigconsultingeu": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"e-Akademie"
 ]
 },
 "radservice": {
@@ -59459,6 +59634,15 @@
 "Remitly"
 ]
 },
+"remmah": {
+"first_seen": "2026-12-16",
+"providers": [
+"T-Mobile Austria GmbH"
+],
+"sender_ids": [
+"SecuSend"
+]
+},
 "remmogroup": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -59484,6 +59668,18 @@
 ],
 "sender_ids": [
 "BELLISSIMA"
+]
+},
+"renaultsterreich": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Alpine",
+"CareService",
+"Dacia",
+"Renault"
 ]
 },
 "renerobineau": {
@@ -61108,6 +61304,15 @@
 "ryanaircrew"
 ]
 },
+"ryangamper": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Ranya"
+]
+},
 "rydetechnology": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62645,6 +62850,15 @@
 ],
 "sender_ids": [
 "ScoutGaming"
+]
+},
+"scovr": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"SCOVR"
 ]
 },
 "scrive": {
@@ -70917,6 +71131,15 @@
 "TIWAG"
 ]
 },
+"tixitlda": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"TIXIT"
+]
+},
 "tixly": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -74224,6 +74447,15 @@
 ],
 "sender_ids": [
 "aha"
+]
+},
+"vereinderwrphilharmoniker": {
+"first_seen": "2026-12-16",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"WPHKanzlei"
 ]
 },
 "vereingegentierfrabrikentierschutzverein": {
@@ -81482,7 +81714,7 @@
 }
 },
 "last_post_date": "2026-12-16",
-"last_run": "2026-12-16T01:23:18+00:00",
+"last_run": "2026-12-16T06:31:46+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
