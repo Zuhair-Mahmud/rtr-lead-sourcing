@@ -787,6 +787,15 @@
 "Sweet"
 ]
 },
+"activetravel": {
+"first_seen": "2026-12-19",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"HUERZELER"
+]
+},
 "acvlabs": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -6020,6 +6029,15 @@
 "AH Mayer"
 ]
 },
+"autohausmayr": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"AH Mayr"
+]
+},
 "autohausnagiller": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -6168,6 +6186,15 @@
 ],
 "sender_ids": [
 "AH Pugl"
+]
+},
+"autohausrachbauer": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Rachbauer"
 ]
 },
 "autohausreichl": {
@@ -9882,6 +9909,16 @@
 "WOODSAPP"
 ]
 },
+"bitbuddies": {
+"first_seen": "2026-12-19",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BitBuddies",
+"MyWebspace"
+]
+},
 "bitcoinformesl": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -11597,6 +11634,15 @@
 ],
 "sender_ids": [
 "GoPlay365"
+]
+},
+"bsharpe": {
+"first_seen": "2026-12-19",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"B-Sharpe"
 ]
 },
 "bshhausgerte": {
@@ -13632,6 +13678,15 @@
 ],
 "sender_ids": [
 "WECHIP"
+]
+},
+"chmsoftwarechristianmerz": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Score Trek"
 ]
 },
 "chocletvielfaltlebenwalterphilippspiragbr": {
@@ -21740,6 +21795,15 @@
 "LMSVBS"
 ]
 },
+"eigenthaler": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Eigenthaler"
+]
+},
 "eigersundkommune": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -22169,6 +22233,15 @@
 ],
 "sender_ids": [
 "Ellevio"
+]
+},
+"elodigitaloffice": {
+"first_seen": "2026-12-19",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ELOsecure"
 ]
 },
 "elody": {
@@ -23541,6 +23614,15 @@
 ],
 "sender_ids": [
 "EUROPASSIST"
+]
+},
+"europcarinternational": {
+"first_seen": "2026-12-19",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"Europcar"
 ]
 },
 "europcarmobilitygroupireland": {
@@ -25359,6 +25441,15 @@
 ],
 "sender_ids": [
 "Ferry"
+]
+},
+"festivaldurirefrancophonefrankophonescomedyfestival": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"F du Rire"
 ]
 },
 "festungsapothekekufstein": {
@@ -44811,6 +44902,15 @@
 "KernEMS"
 ]
 },
+"maxlampelmaier": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Lampelmaier"
+]
+},
 "maxmarafashiongroup": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -56843,6 +56943,15 @@
 "MELIA"
 ]
 },
+"prodinger": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Prodinger"
+]
+},
 "prodrive": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -57032,6 +57141,15 @@
 ],
 "sender_ids": [
 "PRONTOPRO"
+]
+},
+"proofficegruppen": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Plan2learn"
 ]
 },
 "propbinder": {
@@ -57662,6 +57780,15 @@
 ],
 "sender_ids": [
 "RACAJREISEN"
+]
+},
+"racement": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"RACEMENT"
 ]
 },
 "racestarsunipessoallda": {
@@ -59550,6 +59677,15 @@
 "Rk Legal"
 ]
 },
+"rdekors": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Rode Kors"
+]
+},
 "rdekroveriknrgaardjrgensen": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -60349,6 +60485,15 @@
 "RetarusTKN"
 ]
 },
+"retinuewithoutborderrwb": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"RWBCharity"
+]
+},
 "retraitespopulaires": {
 "first_seen": "2026-12-08",
 "providers": [
@@ -60944,6 +61089,15 @@
 ],
 "sender_ids": [
 "Road"
+]
+},
+"roadsurfer": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"Roadsurfer"
 ]
 },
 "roamler": {
@@ -61639,6 +61793,15 @@
 "RMA"
 ]
 },
+"runnorthwest": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"RunNW"
+]
+},
 "rupertfuchseisner": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -62169,6 +62332,15 @@
 ],
 "sender_ids": [
 "Samanet"
+]
+},
+"samdigitalsolutions": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"friendlyway"
 ]
 },
 "samedi": {
@@ -69891,6 +70063,15 @@
 "tamigo"
 ]
 },
+"tanjamussmann": {
+"first_seen": "2026-12-19",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"BodyVita"
+]
+},
 "tantepose": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -70186,6 +70367,15 @@
 ],
 "sender_ids": [
 "TChallenge"
+]
+},
+"teampeschek": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"TeamPeschek"
 ]
 },
 "teampoolpersonalservice": {
@@ -72535,6 +72725,15 @@
 ],
 "sender_ids": [
 "Trialbee"
+]
+},
+"trianvoadoo": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"MundMoebel"
 ]
 },
 "tricoma": {
@@ -79337,6 +79536,15 @@
 "HaugesundMS"
 ]
 },
+"webnolimit": {
+"first_seen": "2026-12-19",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Eurogirls"
+]
+},
 "webofficeitservicemarketing": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -79678,6 +79886,15 @@
 ],
 "sender_ids": [
 "WESTF-MED"
+]
+},
+"westparkkultur": {
+"first_seen": "2026-12-19",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Rosengarten"
 ]
 },
 "weststeinsia": {
@@ -81767,6 +81984,15 @@
 "ZEEDDENT"
 ]
 },
+"zeeg": {
+"first_seen": "2026-12-19",
+"providers": [
+"A1 Telekom Austria Aktiengesellschaft"
+],
+"sender_ids": [
+"ZEEG"
+]
+},
 "zeinerengelbertcmsversicherungsmakler": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -82266,8 +82492,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-18",
-"last_run": "2026-12-18T18:12:56+00:00",
+"last_post_date": "2026-12-19",
+"last_run": "2026-12-19T06:32:11+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
