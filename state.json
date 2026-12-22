@@ -13329,6 +13329,15 @@
 "mObywatel"
 ]
 },
+"centralpay": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"CPAY"
+]
+},
 "centravetcooprative": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -21994,6 +22003,15 @@
 "ELECTRA"
 ]
 },
+"electrolux": {
+"first_seen": "2026-12-22",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"AEG Service"
+]
+},
 "electronic4you": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -23478,6 +23496,15 @@
 "ems",
 "eudt",
 "wassertirol"
+]
+},
+"euklis": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"Euklis"
 ]
 },
 "eunoiaflexco": {
@@ -31787,6 +31814,15 @@
 "headLounge"
 ]
 },
+"headonsolutions": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"studiobookr"
+]
+},
 "headstrong": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -36008,6 +36044,15 @@
 "IRC"
 ]
 },
+"internationaltennisintegrityagency": {
+"first_seen": "2026-12-22",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"TADP"
+]
+},
 "internex": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -36033,6 +36078,15 @@
 ],
 "sender_ids": [
 "BENTRAL"
+]
+},
+"intersportaustria": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"INTERSPORT"
 ]
 },
 "interwebs": {
@@ -38026,6 +38080,15 @@
 ],
 "sender_ids": [
 "KAIKO"
+]
+},
+"kaindlinformatics": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"esraSoft"
 ]
 },
 "kaiserhofanifrichardabsengereu": {
@@ -48606,6 +48669,7 @@
 "NamirialSPA",
 "NamirialTSP",
 "NamirialVPN",
+"SignbookSMS",
 "Unimatica",
 "eSAW",
 "eSaw"
@@ -55044,6 +55108,15 @@
 "sender_ids": [
 "EVE",
 "EVEMonitor"
+]
+},
+"pizzeriaspaghetteriadaandreasrl": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"P&PdaAndrea"
 ]
 },
 "pjlogistik": {
@@ -63903,6 +63976,15 @@
 "SELSEY"
 ]
 },
+"selsystem": {
+"first_seen": "2026-12-22",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"SELSYSTEM"
+]
+},
 "selunexa": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -64445,6 +64527,15 @@
 ],
 "sender_ids": [
 "Shore"
+]
+},
+"shuttlekurierserviceats": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"ATS Shuttle"
 ]
 },
 "siamakghofrani": {
@@ -69155,6 +69246,15 @@
 "SFF"
 ]
 },
+"supergrupaplspzoo": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"KonikOnline"
+]
+},
 "superprof": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -70499,6 +70599,15 @@
 ],
 "sender_ids": [
 "Asemakeskus"
+]
+},
+"techtronicindustriesemea": {
+"first_seen": "2026-12-22",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"Milwaukee"
 ]
 },
 "techwave": {
@@ -76321,6 +76430,18 @@
 "VivaGym"
 ]
 },
+"vivasecur": {
+"first_seen": "2026-12-22",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"LvS Develop",
+"LvS Messe",
+"LvS Staging",
+"LvS-Server"
+]
+},
 "vivicta": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -80558,6 +80679,15 @@
 "Witty"
 ]
 },
+"witzgermanagementmarketing": {
+"first_seen": "2026-12-22",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Paronio"
+]
+},
 "wizinkbanksau": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -82492,8 +82622,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-21",
-"last_run": "2026-12-21T21:44:24+00:00",
+"last_post_date": "2026-12-22",
+"last_run": "2026-12-22T06:32:04+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
