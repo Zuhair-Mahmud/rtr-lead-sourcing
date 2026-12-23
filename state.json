@@ -17520,6 +17520,17 @@
 "Diabetyk24"
 ]
 },
+"diagnosezentrumbetriebsfhrungs": {
+"first_seen": "2026-12-23",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"CT-MRT ND",
+"DZ Stadlau",
+"Roe-Kitz"
+]
+},
 "diagnosezentrumfavoriten": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -32654,6 +32665,15 @@
 "HW Salzburg"
 ]
 },
+"hilotphysikalischetherapieinhimeldatalaguitmller": {
+"first_seen": "2026-12-23",
+"providers": [
+"Twilio Ireland Ltd"
+],
+"sender_ids": [
+"Hilot"
+]
+},
 "hiltideutschland": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -34072,6 +34092,15 @@
 ],
 "sender_ids": [
 "HUS"
+]
+},
+"hutchisondreiaustriacc7841": {
+"first_seen": "2026-12-23",
+"providers": [
+"Hutchison Drei Austria GmbH"
+],
+"sender_ids": [
+"DreiMNATest"
 ]
 },
 "hutschinskimobility": {
@@ -51803,6 +51832,15 @@
 "Bagus",
 "EyeFactory",
 "LZH"
+]
+},
+"optiapp": {
+"first_seen": "2026-12-23",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"OptiApp"
 ]
 },
 "opticomconsulting": {
@@ -69683,9 +69721,11 @@
 "swisslifeselectsterreich": {
 "first_seen": "2026-11-18",
 "providers": [
-"LINK Mobility Austria GmbH"
+"LINK Mobility Austria GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"FiLiP",
 "SLS-AUT"
 ]
 },
@@ -82622,8 +82662,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-22",
-"last_run": "2026-12-22T19:57:37+00:00",
+"last_post_date": "2026-12-23",
+"last_run": "2026-12-23T06:32:12+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
