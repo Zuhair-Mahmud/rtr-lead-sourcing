@@ -13236,6 +13236,15 @@
 "celia-IT"
 ]
 },
+"cembramoneybank": {
+"first_seen": "2026-12-24",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"Cembra"
+]
+},
 "cend": {
 "first_seen": "2026-11-26",
 "providers": [
@@ -26688,6 +26697,15 @@
 "Denis-Focus"
 ]
 },
+"foeduseuropeanorganexchangezs": {
+"first_seen": "2026-12-24",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"FOEDUS"
+]
+},
 "folarisapothekemagpharmzeitlinger": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -26773,6 +26791,15 @@
 ],
 "sender_ids": [
 "foodora"
+]
+},
+"fopnavrotskaolenamykolaivna": {
+"first_seen": "2026-12-24",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"MeatUA"
 ]
 },
 "forageplus": {
@@ -37197,6 +37224,15 @@
 ],
 "sender_ids": [
 "JITROIS"
+]
+},
+"jivebird": {
+"first_seen": "2026-12-24",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"JiveBird"
 ]
 },
 "jkeventgastro": {
@@ -57512,6 +57548,15 @@
 "secEMAIL"
 ]
 },
+"ptnearsoftlda": {
+"first_seen": "2026-12-24",
+"providers": [
+"Belgacom International Carrier Services S.A."
+],
+"sender_ids": [
+"NEARSOFT"
+]
+},
 "ptponline": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -73582,6 +73627,15 @@
 "PhotoPandor"
 ]
 },
+"uabidenfy": {
+"first_seen": "2026-12-24",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"iDenfy"
+]
+},
 "uabjulianusinkaso": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -82662,8 +82716,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-23",
-"last_run": "2026-12-23T19:38:37+00:00",
+"last_post_date": "2026-12-24",
+"last_run": "2026-12-24T06:32:05+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
