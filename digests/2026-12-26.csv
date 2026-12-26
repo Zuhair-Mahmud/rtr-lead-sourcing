@@ -1,0 +1,2 @@
+priority,client_status,company,country,region,sender_id_count,competitors,sender_ids,all_providers,emails,address,reason,first_registered,last_registered,score,country_source
+1,on a competitor,Spiko SAS,AT,core,1,Twilio,SPIKO,Twilio Ireland Ltd,antoine.michon@spiko.io,"A-75001 PARIS FRANCE, 229 RUE SAINT-HONORE",Die beantragte Sender-ID stimmt mit dem offiziellen Firmennamen überein,2026-12-25,2026-12-25,61,address
