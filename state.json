@@ -11825,6 +11825,15 @@
 "Rombach"
 ]
 },
+"buchhandlungspazierer": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SPAZIERER"
+]
+},
 "buchungswelt": {
 "first_seen": "2026-11-19",
 "providers": [
@@ -12705,6 +12714,15 @@
 ],
 "sender_ids": [
 "Bogehoj"
+]
+},
+"camtronics": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"MiniFlex"
 ]
 },
 "canalluxembourgsarl": {
@@ -17861,6 +17879,15 @@
 "FriedGeburt"
 ]
 },
+"diehausrzteennserallgemeinmedizinerdreseichnerhocklmaschekpfallerrinnerbergersonneschneiderbauerwinklerkinderfachrztindrprey": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"PVZ Enns"
+]
+},
 "diehauswirtschaftegen": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -19444,6 +19471,7 @@
 ],
 "sender_ids": [
 "PVZ SBG",
+"PVZ Slbg",
 "PVZSalzburg"
 ]
 },
@@ -19630,6 +19658,15 @@
 "sender_ids": [
 "Dr Gores",
 "DrGores"
+]
+},
+"drhaiderpabingerdrschtzenbergerfrauenheilkundegeburtshilfepraxisgemeinschaft": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GynGersthof"
 ]
 },
 "drhannahmarka": {
@@ -31014,6 +31051,15 @@
 ],
 "sender_ids": [
 "Dr Brodnig"
+]
+},
+"gruppenpraxisthalheim": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"GP Thalheim"
 ]
 },
 "gruppodistribuzione": {
@@ -48249,6 +48295,15 @@
 "mellishair"
 ]
 },
+"mphiitletics": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"HIITletics"
+]
+},
 "mprspkazograniczonodpowiedzialnoci": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -50088,6 +50143,15 @@
 "sender_ids": [
 "NFON",
 "Phone Up"
+]
+},
+"nfsoftorganisationberatungedvsoftwareeu": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"NFSoft-SMS"
 ]
 },
 "ngastronomiehandelsgesgasthausnestroy": {
@@ -65260,6 +65324,15 @@
 "sender_ids": [
 "signoSign",
 "signotec"
+]
+},
+"signselectoreullc": {
+"first_seen": "2026-12-30",
+"providers": [
+"MASS Response Service GmbH"
+],
+"sender_ids": [
+"SignSelect"
 ]
 },
 "sikokoupelny": {
@@ -80548,6 +80621,15 @@
 "Werkstatt"
 ]
 },
+"werkito": {
+"first_seen": "2026-12-30",
+"providers": [
+"Vonage B.V."
+],
+"sender_ids": [
+"WERK"
+]
+},
 "werkstattarbeitandirperchtgerlinde": {
 "first_seen": "2026-12-17",
 "providers": [
@@ -83261,8 +83343,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-29",
-"last_run": "2026-12-29T21:52:27+00:00",
+"last_post_date": "2026-12-30",
+"last_run": "2026-12-30T06:31:54+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
