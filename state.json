@@ -28345,6 +28345,15 @@
 "GAN"
 ]
 },
+"garantiemax": {
+"first_seen": "2026-12-31",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"GARANTIEMAX"
+]
+},
 "gardenwayspolkazograniczonaodpowiedzialnoscia": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -37844,6 +37853,15 @@
 "RoitherMIDW"
 ]
 },
+"johannesschmid": {
+"first_seen": "2026-12-31",
+"providers": [
+"Telnyx Ireland Ltd."
+],
+"sender_ids": [
+"SteadyFlow"
+]
+},
 "johannesweber": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -38088,6 +38106,15 @@
 ],
 "sender_ids": [
 "JTBANKA"
+]
+},
+"jtlsoftware": {
+"first_seen": "2026-12-31",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"JTLShipping"
 ]
 },
 "jtoyhtit": {
@@ -64105,9 +64132,11 @@
 "scrive": {
 "first_seen": "2026-11-18",
 "providers": [
-"T-Mobile Austria GmbH"
+"T-Mobile Austria GmbH",
+"Twilio Ireland Ltd"
 ],
 "sender_ids": [
+"CBVerify",
 "Scrive"
 ]
 },
@@ -72168,6 +72197,15 @@
 "TM Italia"
 ]
 },
+"ticketoo": {
+"first_seen": "2026-12-31",
+"providers": [
+"MessageBird B.V."
+],
+"sender_ids": [
+"Ticketoo"
+]
+},
 "ticketswap": {
 "first_seen": "2026-11-18",
 "providers": [
@@ -75630,6 +75668,15 @@
 "sender_ids": [
 "Dressmann",
 "Junkyard"
+]
+},
+"vasaloppsfreningenslenmora": {
+"first_seen": "2026-12-31",
+"providers": [
+"LINK Mobility Austria GmbH"
+],
+"sender_ids": [
+"Vasaloppet"
 ]
 },
 "vascogroupspzoo": {
@@ -83343,8 +83390,8 @@
 ]
 }
 },
-"last_post_date": "2026-12-30",
-"last_run": "2026-12-30T20:19:26+00:00",
+"last_post_date": "2026-12-31",
+"last_run": "2026-12-31T06:32:01+00:00",
 "source": "https://data.rtr.at/api/v2/tables/tk-sms?mediaType=json&unpaged=true",
 "version": 2
 }
